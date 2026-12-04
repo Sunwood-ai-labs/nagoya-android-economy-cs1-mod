@@ -1,0 +1,12 @@
+{
+  "priorAndroid": "F33548171116F044E5C028DB857E669EAE7BC82D32710D82ACE798C1A8B247A7",
+  "flagsByHours": {
+    "8": "-nagoya-android-eight-hour-shifts",
+    "10": "-nagoya-android-ten-hour-shifts"
+  },
+  "receivingFlag": "-nagoya-android-retail-intake-hours",
+  "retailAuditFlag": "-nagoya-retail-visit-audit",
+  "android": "6ABD18125BC79A3AF94EE907B96485E733C4672DF13783024A2EECC1524EDB4C",
+  "priorBridge": "5141DFC1BA422566ECB5605A42CCAC8D2C8905B03E4C9865AF3E2F64E77764B5",
+  "bridge": "E70D414003C6E152C4AA57338657529B7A41A5A8A92D25362B44B99840F388A3"
+}

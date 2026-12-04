@@ -1,0 +1,204 @@
+{
+  "counts": {
+    "Industrial": 27,
+    "Commercial": 11,
+    "Office": 1
+  },
+  "workers": [
+    {
+      "android": 39688,
+      "building": 805,
+      "service": "Industrial"
+    },
+    {
+      "android": 122530,
+      "building": 16267,
+      "service": "Industrial"
+    },
+    {
+      "android": 122532,
+      "building": 14190,
+      "service": "Industrial"
+    },
+    {
+      "android": 122533,
+      "building": 34293,
+      "service": "Commercial"
+    },
+    {
+      "android": 122537,
+      "building": 6996,
+      "service": "Industrial"
+    },
+    {
+      "android": 122538,
+      "building": 21735,
+      "service": "Industrial"
+    },
+    {
+      "android": 190656,
+      "building": 32278,
+      "service": "Commercial"
+    },
+    {
+      "android": 264798,
+      "building": 22274,
+      "service": "Commercial"
+    },
+    {
+      "android": 270704,
+      "building": 6265,
+      "service": "Industrial"
+    },
+    {
+      "android": 270714,
+      "building": 6265,
+      "service": "Industrial"
+    },
+    {
+      "android": 270717,
+      "building": 10553,
+      "service": "Industrial"
+    },
+    {
+      "android": 270721,
+      "building": 23053,
+      "service": "Industrial"
+    },
+    {
+      "android": 474892,
+      "building": 5841,
+      "service": "Industrial"
+    },
+    {
+      "android": 536777,
+      "building": 27496,
+      "service": "Industrial"
+    },
+    {
+      "android": 536779,
+      "building": 37137,
+      "service": "Industrial"
+    },
+    {
+      "android": 536807,
+      "building": 10122,
+      "service": "Commercial"
+    },
+    {
+      "android": 536809,
+      "building": 114,
+      "service": "Industrial"
+    },
+    {
+      "android": 540701,
+      "building": 14190,
+      "service": "Industrial"
+    },
+    {
+      "android": 540708,
+      "building": 32087,
+      "service": "Industrial"
+    },
+    {
+      "android": 723699,
+      "building": 4428,
+      "service": "Industrial"
+    },
+    {
+      "android": 723716,
+      "building": 31026,
+      "service": "Industrial"
+    },
+    {
+      "android": 723724,
+      "building": 13205,
+      "service": "Industrial"
+    },
+    {
+      "android": 792160,
+      "building": 40559,
+      "service": "Commercial"
+    },
+    {
+      "android": 913028,
+      "building": 3390,
+      "service": "Industrial"
+    },
+    {
+      "android": 913033,
+      "building": 40805,
+      "service": "Industrial"
+    },
+    {
+      "android": 913036,
+      "building": 15294,
+      "service": "Commercial"
+    },
+    {
+      "android": 913050,
+      "building": 40748,
+      "service": "Commercial"
+    },
+    {
+      "android": 913071,
+      "building": 45649,
+      "service": "Industrial"
+    },
+    {
+      "android": 913075,
+      "building": 19818,
+      "service": "Industrial"
+    },
+    {
+      "android": 913079,
+      "building": 22702,
+      "service": "Commercial"
+    },
+    {
+      "android": 913096,
+      "building": 34150,
+      "service": "Commercial"
+    },
+    {
+      "android": 1007808,
+      "building": 41070,
+      "service": "Industrial"
+    },
+    {
+      "android": 1007820,
+      "building": 41070,
+      "service": "Industrial"
+    },
+    {
+      "android": 1007842,
+      "building": 41070,
+      "service": "Industrial"
+    },
+    {
+      "android": 1007849,
+      "building": 14446,
+      "service": "Commercial"
+    },
+    {
+      "android": 1048526,
+      "building": 28058,
+      "service": "Industrial"
+    },
+    {
+      "android": 1048544,
+      "building": 22575,
+      "service": "Office"
+    },
+    {
+      "android": 1048546,
+      "building": 14446,
+      "service": "Commercial"
+    },
+    {
+      "android": 1048564,
+      "building": 46260,
+      "service": "Industrial"
+    }
+  ]
+}

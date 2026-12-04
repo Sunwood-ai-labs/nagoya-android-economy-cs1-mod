@@ -1,0 +1,1735 @@
+{
+  "runs": {
+    "a-0": {
+      "dose": 0,
+      "block": "a",
+      "launchUtc": "2026-11-30T00:15:38.9831584Z",
+      "pId": 77296,
+      "admissions": [],
+      "ids": [],
+      "birthShifts": {},
+      "days": {
+        "30": {
+          "frame": 548858,
+          "time": "0003-07-27T23:45:14",
+          "officeVacancies": 241,
+          "officeCapacity": 1045,
+          "officeRegistered": 804,
+          "originalJobs": 18297,
+          "originalJobLossObserved": 621,
+          "originalReemployedObserved": 116,
+          "originalHiredFromOutsideWork": 1970,
+          "originalDepartedWithoutObservedDeath": 3474,
+          "cashChangeRaw": 10101161
+        },
+        "60": {
+          "frame": 566413,
+          "time": "0003-08-26T23:46:59",
+          "officeVacancies": 215,
+          "officeCapacity": 1072,
+          "officeRegistered": 857,
+          "originalJobs": 17923,
+          "originalJobLossObserved": 1293,
+          "originalReemployedObserved": 218,
+          "originalHiredFromOutsideWork": 2361,
+          "originalDepartedWithoutObservedDeath": 3510,
+          "cashChangeRaw": 16731033
+        },
+        "90": {
+          "frame": 583968,
+          "time": "0003-09-25T23:48:45",
+          "officeVacancies": 199,
+          "officeCapacity": 1106,
+          "officeRegistered": 907,
+          "originalJobs": 17313,
+          "originalJobLossObserved": 2216,
+          "originalReemployedObserved": 429,
+          "originalHiredFromOutsideWork": 2703,
+          "originalDepartedWithoutObservedDeath": 3596,
+          "cashChangeRaw": 21486375
+        }
+      },
+      "humanJobsAt90": 20155,
+      "combinedJobsAt90": 20192,
+      "newAndroidResidentsAt90": 0,
+      "newAndroidJobsAt90": 0
+    },
+    "a-100": {
+      "dose": 100,
+      "block": "a",
+      "launchUtc": "2026-11-30T00:21:39.5780271Z",
+      "pId": 66456,
+      "admissions": [
+        [
+          19,
+          442406
+        ],
+        [
+          198,
+          92805
+        ],
+        [
+          472,
+          98420
+        ],
+        [
+          822,
+          269378
+        ],
+        [
+          716,
+          236469
+        ],
+        [
+          383,
+          484907
+        ],
+        [
+          698,
+          17281
+        ],
+        [
+          1145,
+          94374
+        ],
+        [
+          752,
+          272985
+        ],
+        [
+          248,
+          210200
+        ],
+        [
+          714,
+          279061
+        ],
+        [
+          158,
+          34963
+        ],
+        [
+          296,
+          12594
+        ],
+        [
+          266,
+          390061
+        ],
+        [
+          794,
+          289317
+        ],
+        [
+          79,
+          502462
+        ],
+        [
+          162,
+          309307
+        ],
+        [
+          235,
+          175355
+        ],
+        [
+          251,
+          455555
+        ],
+        [
+          415,
+          59442
+        ],
+        [
+          476,
+          305787
+        ],
+        [
+          705,
+          262801
+        ],
+        [
+          880,
+          400006
+        ],
+        [
+          1122,
+          387641
+        ],
+        [
+          1127,
+          150466
+        ],
+        [
+          1586,
+          237496
+        ],
+        [
+          1626,
+          346726
+        ],
+        [
+          2065,
+          299040
+        ],
+        [
+          2078,
+          141279
+        ],
+        [
+          2124,
+          156810
+        ],
+        [
+          2179,
+          439742
+        ],
+        [
+          2241,
+          132598
+        ],
+        [
+          2307,
+          264391
+        ],
+        [
+          2559,
+          14292
+        ],
+        [
+          2783,
+          417407
+        ],
+        [
+          2806,
+          501774
+        ],
+        [
+          2901,
+          232025
+        ],
+        [
+          3697,
+          285829
+        ],
+        [
+          3903,
+          272614
+        ],
+        [
+          675,
+          238691
+        ],
+        [
+          1571,
+          410646
+        ],
+        [
+          3264,
+          451822
+        ],
+        [
+          4343,
+          300202
+        ],
+        [
+          6064,
+          41312
+        ],
+        [
+          6226,
+          499471
+        ],
+        [
+          6832,
+          393284
+        ],
+        [
+          7918,
+          75385
+        ],
+        [
+          8612,
+          456937
+        ],
+        [
+          8768,
+          434474
+        ],
+        [
+          9628,
+          329356
+        ],
+        [
+          10409,
+          342763
+        ],
+        [
+          11226,
+          54791
+        ],
+        [
+          12187,
+          43787
+        ],
+        [
+          13627,
+          8320
+        ],
+        [
+          14441,
+          210597
+        ],
+        [
+          15939,
+          71513
+        ],
+        [
+          17096,
+          167652
+        ],
+        [
+          18795,
+          448727
+        ],
+        [
+          18839,
+          251774
+        ],
+        [
+          19816,
+          322210
+        ],
+        [
+          23473,
+          209752
+        ],
+        [
+          23829,
+          270340
+        ],
+        [
+          24057,
+          439270
+        ],
+        [
+          472,
+          316965
+        ],
+        [
+          763,
+          111894
+        ],
+        [
+          858,
+          19455
+        ],
+        [
+          1328,
+          241594
+        ],
+        [
+          1827,
+          515315
+        ],
+        [
+          2761,
+          184467
+        ],
+        [
+          2971,
+          322573
+        ],
+        [
+          3039,
+          363705
+        ],
+        [
+          6683,
+          206222
+        ],
+        [
+          6910,
+          141549
+        ],
+        [
+          7273,
+          113479
+        ],
+        [
+          7414,
+          318338
+        ],
+        [
+          10494,
+          324295
+        ],
+        [
+          11080,
+          416097
+        ],
+        [
+          11929,
+          394478
+        ],
+        [
+          12856,
+          235387
+        ],
+        [
+          13287,
+          69459
+        ],
+        [
+          13474,
+          498379
+        ],
+        [
+          13511,
+          336599
+        ],
+        [
+          14010,
+          384903
+        ],
+        [
+          14270,
+          42426
+        ],
+        [
+          16217,
+          381850
+        ],
+        [
+          16430,
+          577
+        ],
+        [
+          17320,
+          327156
+        ],
+        [
+          822,
+          474771
+        ],
+        [
+          1004,
+          450236
+        ],
+        [
+          2178,
+          334525
+        ],
+        [
+          2781,
+          399754
+        ],
+        [
+          2972,
+          408184
+        ],
+        [
+          3131,
+          46089
+        ],
+        [
+          4092,
+          154192
+        ],
+        [
+          4591,
+          99855
+        ],
+        [
+          6638,
+          521879
+        ],
+        [
+          8423,
+          189707
+        ],
+        [
+          9243,
+          57846
+        ],
+        [
+          10550,
+          435608
+        ],
+        [
+          10807,
+          179160
+        ]
+      ],
+      "ids": [
+        9594,
+        10581,
+        39686,
+        39688,
+        65522,
+        99696,
+        99699,
+        122534,
+        127571,
+        127574,
+        200196,
+        200207,
+        266285,
+        266291,
+        270704,
+        281633,
+        323745,
+        334761,
+        336573,
+        369127,
+        369146,
+        369154,
+        369931,
+        369939,
+        386692,
+        474877,
+        474888,
+        474912,
+        474914,
+        474918,
+        488090,
+        488102,
+        528803,
+        528816,
+        528829,
+        528842,
+        528844,
+        528846,
+        528848,
+        536760,
+        536787,
+        536806,
+        536808,
+        540671,
+        540683,
+        540695,
+        540709,
+        544888,
+        546665,
+        546680,
+        572366,
+        572378,
+        572393,
+        572407,
+        600014,
+        656126,
+        656143,
+        702750,
+        702771,
+        702790,
+        707877,
+        717958,
+        717975,
+        723678,
+        723697,
+        723732,
+        723734,
+        723736,
+        723738,
+        752562,
+        752582,
+        752601,
+        784098,
+        784140,
+        792098,
+        792115,
+        792154,
+        799687,
+        862607,
+        862654,
+        872409,
+        872434,
+        913033,
+        913058,
+        913079,
+        913092,
+        913096,
+        921467,
+        921491,
+        946011,
+        971444,
+        971468,
+        992655,
+        992684,
+        996755,
+        996807,
+        1007856,
+        1029486,
+        1048546,
+        1048560
+      ],
+      "birthShifts": {
+        "9594": "day",
+        "10581": "day",
+        "39686": "day",
+        "39688": "night",
+        "65522": "night",
+        "99696": "night",
+        "99699": "day",
+        "122534": "day",
+        "127571": "day",
+        "127574": "day",
+        "200196": "night",
+        "200207": "night",
+        "266285": "day",
+        "266291": "night",
+        "270704": "day",
+        "281633": "night",
+        "323745": "day",
+        "334761": "night",
+        "336573": "night",
+        "369127": "day",
+        "369146": "night",
+        "369154": "night",
+        "369931": "night",
+        "369939": "night",
+        "386692": "night",
+        "474877": "day",
+        "474888": "night",
+        "474912": "night",
+        "474914": "night",
+        "474918": "day",
+        "488090": "day",
+        "488102": "night",
+        "528803": "day",
+        "528816": "day",
+        "528829": "day",
+        "528842": "day",
+        "528844": "night",
+        "528846": "night",
+        "528848": "day",
+        "536760": "night",
+        "536787": "night",
+        "536806": "day",
+        "536808": "night",
+        "540671": "day",
+        "540683": "day",
+        "540695": "night",
+        "540709": "night",
+        "544888": "day",
+        "546665": "night",
+        "546680": "night",
+        "572366": "night",
+        "572378": "day",
+        "572393": "day",
+        "572407": "night",
+        "600014": "day",
+        "656126": "day",
+        "656143": "night",
+        "702750": "day",
+        "702771": "day",
+        "702790": "day",
+        "707877": "day",
+        "717958": "day",
+        "717975": "night",
+        "723678": "night",
+        "723697": "day",
+        "723732": "night",
+        "723734": "day",
+        "723736": "day",
+        "723738": "night",
+        "752562": "night",
+        "752582": "day",
+        "752601": "night",
+        "784098": "day",
+        "784140": "day",
+        "792098": "day",
+        "792115": "night",
+        "792154": "day",
+        "799687": "night",
+        "862607": "day",
+        "862654": "day",
+        "872409": "day",
+        "872434": "night",
+        "913033": "day",
+        "913058": "night",
+        "913079": "night",
+        "913092": "night",
+        "913096": "day",
+        "921467": "night",
+        "921491": "night",
+        "946011": "night",
+        "971444": "day",
+        "971468": "day",
+        "992655": "night",
+        "992684": "day",
+        "996755": "day",
+        "996807": "night",
+        "1007856": "day",
+        "1029486": "day",
+        "1048546": "day",
+        "1048560": "night"
+      },
+      "days": {
+        "30": {
+          "frame": 548858,
+          "time": "0003-07-27T23:45:14",
+          "officeVacancies": 213,
+          "officeCapacity": 1033,
+          "officeRegistered": 820,
+          "originalJobs": 18253,
+          "originalJobLossObserved": 617,
+          "originalReemployedObserved": 133,
+          "originalHiredFromOutsideWork": 1933,
+          "originalDepartedWithoutObservedDeath": 3482,
+          "cashChangeRaw": 10106345
+        },
+        "60": {
+          "frame": 566413,
+          "time": "0003-08-26T23:46:59",
+          "officeVacancies": 215,
+          "officeCapacity": 1054,
+          "officeRegistered": 839,
+          "originalJobs": 17970,
+          "originalJobLossObserved": 1237,
+          "originalReemployedObserved": 230,
+          "originalHiredFromOutsideWork": 2361,
+          "originalDepartedWithoutObservedDeath": 3518,
+          "cashChangeRaw": 16770613
+        },
+        "90": {
+          "frame": 583968,
+          "time": "0003-09-25T23:48:45",
+          "officeVacancies": 222,
+          "officeCapacity": 1082,
+          "officeRegistered": 860,
+          "originalJobs": 17290,
+          "originalJobLossObserved": 2208,
+          "originalReemployedObserved": 444,
+          "originalHiredFromOutsideWork": 2714,
+          "originalDepartedWithoutObservedDeath": 3669,
+          "cashChangeRaw": 21519722
+        }
+      },
+      "humanJobsAt90": 20222,
+      "combinedJobsAt90": 20283,
+      "newAndroidResidentsAt90": 22,
+      "newAndroidJobsAt90": 22
+    },
+    "a-10": {
+      "dose": 10,
+      "block": "a",
+      "launchUtc": "2026-11-30T00:27:12.9553197Z",
+      "pId": 74584,
+      "admissions": [
+        [
+          19,
+          442406
+        ],
+        [
+          198,
+          92805
+        ],
+        [
+          472,
+          98420
+        ],
+        [
+          822,
+          269378
+        ],
+        [
+          716,
+          236469
+        ],
+        [
+          383,
+          484907
+        ],
+        [
+          698,
+          17281
+        ],
+        [
+          1145,
+          94374
+        ],
+        [
+          752,
+          272985
+        ],
+        [
+          248,
+          210200
+        ]
+      ],
+      "ids": [
+        474914,
+        474918,
+        528846,
+        528848,
+        536806,
+        536808,
+        723736,
+        723738,
+        913092,
+        913096
+      ],
+      "birthShifts": {
+        "474914": "night",
+        "474918": "day",
+        "528846": "night",
+        "528848": "day",
+        "536806": "day",
+        "536808": "night",
+        "723736": "day",
+        "723738": "night",
+        "913092": "night",
+        "913096": "day"
+      },
+      "days": {
+        "30": {
+          "frame": 548858,
+          "time": "0003-07-27T23:45:14",
+          "officeVacancies": 235,
+          "officeCapacity": 1042,
+          "officeRegistered": 807,
+          "originalJobs": 18210,
+          "originalJobLossObserved": 629,
+          "originalReemployedObserved": 124,
+          "originalHiredFromOutsideWork": 1879,
+          "originalDepartedWithoutObservedDeath": 3488,
+          "cashChangeRaw": 10148244
+        },
+        "60": {
+          "frame": 566413,
+          "time": "0003-08-26T23:46:59",
+          "officeVacancies": 228,
+          "officeCapacity": 1083,
+          "officeRegistered": 855,
+          "originalJobs": 17885,
+          "originalJobLossObserved": 1273,
+          "originalReemployedObserved": 221,
+          "originalHiredFromOutsideWork": 2271,
+          "originalDepartedWithoutObservedDeath": 3519,
+          "cashChangeRaw": 16806632
+        },
+        "90": {
+          "frame": 583968,
+          "time": "0003-09-25T23:48:45",
+          "officeVacancies": 197,
+          "officeCapacity": 1120,
+          "officeRegistered": 923,
+          "originalJobs": 17268,
+          "originalJobLossObserved": 2205,
+          "originalReemployedObserved": 434,
+          "originalHiredFromOutsideWork": 2636,
+          "originalDepartedWithoutObservedDeath": 3615,
+          "cashChangeRaw": 21510175
+        }
+      },
+      "humanJobsAt90": 20142,
+      "combinedJobsAt90": 20184,
+      "newAndroidResidentsAt90": 2,
+      "newAndroidJobsAt90": 2
+    },
+    "b-10": {
+      "dose": 10,
+      "block": "b",
+      "launchUtc": "2026-11-30T00:32:48.2456435Z",
+      "pId": 3704,
+      "admissions": [
+        [
+          19,
+          442406
+        ],
+        [
+          198,
+          92805
+        ],
+        [
+          472,
+          98420
+        ],
+        [
+          822,
+          269378
+        ],
+        [
+          716,
+          236469
+        ],
+        [
+          383,
+          484907
+        ],
+        [
+          698,
+          17281
+        ],
+        [
+          1145,
+          94374
+        ],
+        [
+          752,
+          272985
+        ],
+        [
+          248,
+          210200
+        ]
+      ],
+      "ids": [
+        474914,
+        474918,
+        528846,
+        528848,
+        536806,
+        536808,
+        723736,
+        723738,
+        913092,
+        913096
+      ],
+      "birthShifts": {
+        "474914": "night",
+        "474918": "day",
+        "528846": "night",
+        "528848": "day",
+        "536806": "day",
+        "536808": "night",
+        "723736": "day",
+        "723738": "night",
+        "913092": "night",
+        "913096": "day"
+      },
+      "days": {
+        "30": {
+          "frame": 548858,
+          "time": "0003-07-27T23:45:14",
+          "officeVacancies": 227,
+          "officeCapacity": 1019,
+          "officeRegistered": 792,
+          "originalJobs": 18268,
+          "originalJobLossObserved": 617,
+          "originalReemployedObserved": 113,
+          "originalHiredFromOutsideWork": 1948,
+          "originalDepartedWithoutObservedDeath": 3501,
+          "cashChangeRaw": 10166214
+        },
+        "60": {
+          "frame": 566413,
+          "time": "0003-08-26T23:46:59",
+          "officeVacancies": 215,
+          "officeCapacity": 1054,
+          "officeRegistered": 839,
+          "originalJobs": 17952,
+          "originalJobLossObserved": 1274,
+          "originalReemployedObserved": 198,
+          "originalHiredFromOutsideWork": 2381,
+          "originalDepartedWithoutObservedDeath": 3527,
+          "cashChangeRaw": 16801765
+        },
+        "90": {
+          "frame": 583968,
+          "time": "0003-09-25T23:48:45",
+          "officeVacancies": 220,
+          "officeCapacity": 1077,
+          "officeRegistered": 857,
+          "originalJobs": 17332,
+          "originalJobLossObserved": 2216,
+          "originalReemployedObserved": 434,
+          "originalHiredFromOutsideWork": 2727,
+          "originalDepartedWithoutObservedDeath": 3629,
+          "cashChangeRaw": 21502028
+        }
+      },
+      "humanJobsAt90": 20207,
+      "combinedJobsAt90": 20250,
+      "newAndroidResidentsAt90": 3,
+      "newAndroidJobsAt90": 3
+    },
+    "b-100": {
+      "dose": 100,
+      "block": "b",
+      "launchUtc": "2026-11-30T00:38:20.3075297Z",
+      "pId": 43044,
+      "admissions": [
+        [
+          19,
+          442406
+        ],
+        [
+          198,
+          92805
+        ],
+        [
+          472,
+          98420
+        ],
+        [
+          822,
+          269378
+        ],
+        [
+          716,
+          236469
+        ],
+        [
+          383,
+          484907
+        ],
+        [
+          698,
+          17281
+        ],
+        [
+          1145,
+          94374
+        ],
+        [
+          752,
+          272985
+        ],
+        [
+          248,
+          210200
+        ],
+        [
+          714,
+          279061
+        ],
+        [
+          158,
+          34963
+        ],
+        [
+          296,
+          12594
+        ],
+        [
+          266,
+          390061
+        ],
+        [
+          794,
+          289317
+        ],
+        [
+          79,
+          502462
+        ],
+        [
+          162,
+          309307
+        ],
+        [
+          235,
+          175355
+        ],
+        [
+          251,
+          455555
+        ],
+        [
+          415,
+          59442
+        ],
+        [
+          476,
+          305787
+        ],
+        [
+          705,
+          262801
+        ],
+        [
+          880,
+          400006
+        ],
+        [
+          1122,
+          387641
+        ],
+        [
+          1127,
+          150466
+        ],
+        [
+          1586,
+          237496
+        ],
+        [
+          1626,
+          346726
+        ],
+        [
+          2065,
+          299040
+        ],
+        [
+          2078,
+          141279
+        ],
+        [
+          2124,
+          156810
+        ],
+        [
+          2179,
+          439742
+        ],
+        [
+          2241,
+          132598
+        ],
+        [
+          2307,
+          264391
+        ],
+        [
+          2559,
+          14292
+        ],
+        [
+          2783,
+          417407
+        ],
+        [
+          2806,
+          501774
+        ],
+        [
+          2901,
+          232025
+        ],
+        [
+          3697,
+          285829
+        ],
+        [
+          3903,
+          272614
+        ],
+        [
+          675,
+          238691
+        ],
+        [
+          1571,
+          410646
+        ],
+        [
+          3264,
+          451822
+        ],
+        [
+          4343,
+          300202
+        ],
+        [
+          6064,
+          41312
+        ],
+        [
+          6226,
+          499471
+        ],
+        [
+          6832,
+          393284
+        ],
+        [
+          7918,
+          75385
+        ],
+        [
+          8612,
+          456937
+        ],
+        [
+          8768,
+          434474
+        ],
+        [
+          9628,
+          329356
+        ],
+        [
+          10409,
+          342763
+        ],
+        [
+          11226,
+          54791
+        ],
+        [
+          12187,
+          43787
+        ],
+        [
+          13627,
+          8320
+        ],
+        [
+          14441,
+          210597
+        ],
+        [
+          15939,
+          71513
+        ],
+        [
+          17096,
+          167652
+        ],
+        [
+          18795,
+          448727
+        ],
+        [
+          18839,
+          251774
+        ],
+        [
+          19816,
+          322210
+        ],
+        [
+          23473,
+          209752
+        ],
+        [
+          23829,
+          270340
+        ],
+        [
+          24057,
+          439270
+        ],
+        [
+          472,
+          316965
+        ],
+        [
+          763,
+          111894
+        ],
+        [
+          858,
+          19455
+        ],
+        [
+          1328,
+          241594
+        ],
+        [
+          1827,
+          515315
+        ],
+        [
+          2761,
+          184467
+        ],
+        [
+          2971,
+          322573
+        ],
+        [
+          3039,
+          363705
+        ],
+        [
+          6683,
+          206222
+        ],
+        [
+          6910,
+          141549
+        ],
+        [
+          7273,
+          113479
+        ],
+        [
+          7414,
+          318338
+        ],
+        [
+          10494,
+          324295
+        ],
+        [
+          11080,
+          416097
+        ],
+        [
+          11929,
+          394478
+        ],
+        [
+          12856,
+          235387
+        ],
+        [
+          13287,
+          69459
+        ],
+        [
+          13474,
+          498379
+        ],
+        [
+          13511,
+          336599
+        ],
+        [
+          14010,
+          384903
+        ],
+        [
+          14270,
+          42426
+        ],
+        [
+          16217,
+          381850
+        ],
+        [
+          16430,
+          577
+        ],
+        [
+          17320,
+          327156
+        ],
+        [
+          822,
+          474771
+        ],
+        [
+          1004,
+          450236
+        ],
+        [
+          2178,
+          334525
+        ],
+        [
+          2781,
+          399754
+        ],
+        [
+          2972,
+          408184
+        ],
+        [
+          3131,
+          46089
+        ],
+        [
+          4092,
+          154192
+        ],
+        [
+          4591,
+          99855
+        ],
+        [
+          6638,
+          521879
+        ],
+        [
+          8423,
+          189707
+        ],
+        [
+          9243,
+          57846
+        ],
+        [
+          10550,
+          435608
+        ],
+        [
+          10807,
+          179160
+        ]
+      ],
+      "ids": [
+        9594,
+        10581,
+        39686,
+        39688,
+        65522,
+        99696,
+        99699,
+        122534,
+        127571,
+        127574,
+        200196,
+        200207,
+        266285,
+        266291,
+        270704,
+        281633,
+        323745,
+        334761,
+        336573,
+        369127,
+        369146,
+        369154,
+        369931,
+        369939,
+        386692,
+        474877,
+        474888,
+        474912,
+        474914,
+        474918,
+        488090,
+        488102,
+        528803,
+        528816,
+        528829,
+        528842,
+        528844,
+        528846,
+        528848,
+        536760,
+        536787,
+        536806,
+        536808,
+        540671,
+        540683,
+        540695,
+        540709,
+        544888,
+        546665,
+        546680,
+        572366,
+        572378,
+        572393,
+        572407,
+        600014,
+        656126,
+        656143,
+        702750,
+        702771,
+        702790,
+        707877,
+        717958,
+        717975,
+        723678,
+        723697,
+        723732,
+        723734,
+        723736,
+        723738,
+        752562,
+        752582,
+        752601,
+        784098,
+        784140,
+        792098,
+        792115,
+        792154,
+        799687,
+        862607,
+        862654,
+        872409,
+        872434,
+        913033,
+        913058,
+        913079,
+        913092,
+        913096,
+        921467,
+        921491,
+        946011,
+        971444,
+        971468,
+        992655,
+        992684,
+        996755,
+        996807,
+        1007856,
+        1029486,
+        1048546,
+        1048560
+      ],
+      "birthShifts": {
+        "9594": "day",
+        "10581": "day",
+        "39686": "day",
+        "39688": "night",
+        "65522": "night",
+        "99696": "night",
+        "99699": "day",
+        "122534": "day",
+        "127571": "day",
+        "127574": "day",
+        "200196": "night",
+        "200207": "night",
+        "266285": "day",
+        "266291": "night",
+        "270704": "day",
+        "281633": "night",
+        "323745": "day",
+        "334761": "night",
+        "336573": "night",
+        "369127": "day",
+        "369146": "night",
+        "369154": "night",
+        "369931": "night",
+        "369939": "night",
+        "386692": "night",
+        "474877": "day",
+        "474888": "night",
+        "474912": "night",
+        "474914": "night",
+        "474918": "day",
+        "488090": "day",
+        "488102": "night",
+        "528803": "day",
+        "528816": "day",
+        "528829": "day",
+        "528842": "day",
+        "528844": "night",
+        "528846": "night",
+        "528848": "day",
+        "536760": "night",
+        "536787": "night",
+        "536806": "day",
+        "536808": "night",
+        "540671": "day",
+        "540683": "day",
+        "540695": "night",
+        "540709": "night",
+        "544888": "day",
+        "546665": "night",
+        "546680": "night",
+        "572366": "night",
+        "572378": "day",
+        "572393": "day",
+        "572407": "night",
+        "600014": "day",
+        "656126": "day",
+        "656143": "night",
+        "702750": "day",
+        "702771": "day",
+        "702790": "day",
+        "707877": "day",
+        "717958": "day",
+        "717975": "night",
+        "723678": "night",
+        "723697": "day",
+        "723732": "night",
+        "723734": "day",
+        "723736": "day",
+        "723738": "night",
+        "752562": "night",
+        "752582": "day",
+        "752601": "night",
+        "784098": "day",
+        "784140": "day",
+        "792098": "day",
+        "792115": "night",
+        "792154": "day",
+        "799687": "night",
+        "862607": "day",
+        "862654": "day",
+        "872409": "day",
+        "872434": "night",
+        "913033": "day",
+        "913058": "night",
+        "913079": "night",
+        "913092": "night",
+        "913096": "day",
+        "921467": "night",
+        "921491": "night",
+        "946011": "night",
+        "971444": "day",
+        "971468": "day",
+        "992655": "night",
+        "992684": "day",
+        "996755": "day",
+        "996807": "night",
+        "1007856": "day",
+        "1029486": "day",
+        "1048546": "day",
+        "1048560": "night"
+      },
+      "days": {
+        "30": {
+          "frame": 548858,
+          "time": "0003-07-27T23:45:14",
+          "officeVacancies": 216,
+          "officeCapacity": 1029,
+          "officeRegistered": 813,
+          "originalJobs": 18267,
+          "originalJobLossObserved": 606,
+          "originalReemployedObserved": 120,
+          "originalHiredFromOutsideWork": 1920,
+          "originalDepartedWithoutObservedDeath": 3484,
+          "cashChangeRaw": 10120629
+        },
+        "60": {
+          "frame": 566413,
+          "time": "0003-08-26T23:46:59",
+          "officeVacancies": 210,
+          "officeCapacity": 1067,
+          "officeRegistered": 857,
+          "originalJobs": 17973,
+          "originalJobLossObserved": 1254,
+          "originalReemployedObserved": 222,
+          "originalHiredFromOutsideWork": 2362,
+          "originalDepartedWithoutObservedDeath": 3512,
+          "cashChangeRaw": 16812060
+        },
+        "90": {
+          "frame": 583968,
+          "time": "0003-09-25T23:48:45",
+          "officeVacancies": 199,
+          "officeCapacity": 1090,
+          "officeRegistered": 891,
+          "originalJobs": 17361,
+          "originalJobLossObserved": 2201,
+          "originalReemployedObserved": 450,
+          "originalHiredFromOutsideWork": 2721,
+          "originalDepartedWithoutObservedDeath": 3580,
+          "cashChangeRaw": 21636477
+        }
+      },
+      "humanJobsAt90": 20319,
+      "combinedJobsAt90": 20381,
+      "newAndroidResidentsAt90": 26,
+      "newAndroidJobsAt90": 26
+    },
+    "b-0": {
+      "dose": 0,
+      "block": "b",
+      "launchUtc": "2026-11-30T00:44:00.9264365Z",
+      "pId": 73568,
+      "admissions": [],
+      "ids": [],
+      "birthShifts": {},
+      "days": {
+        "30": {
+          "frame": 548858,
+          "time": "0003-07-27T23:45:14",
+          "officeVacancies": 241,
+          "officeCapacity": 1016,
+          "officeRegistered": 775,
+          "originalJobs": 18252,
+          "originalJobLossObserved": 609,
+          "originalReemployedObserved": 124,
+          "originalHiredFromOutsideWork": 1895,
+          "originalDepartedWithoutObservedDeath": 3488,
+          "cashChangeRaw": 10115876
+        },
+        "60": {
+          "frame": 566413,
+          "time": "0003-08-26T23:46:59",
+          "officeVacancies": 223,
+          "officeCapacity": 1041,
+          "officeRegistered": 818,
+          "originalJobs": 17949,
+          "originalJobLossObserved": 1245,
+          "originalReemployedObserved": 219,
+          "originalHiredFromOutsideWork": 2317,
+          "originalDepartedWithoutObservedDeath": 3526,
+          "cashChangeRaw": 16756938
+        },
+        "90": {
+          "frame": 583968,
+          "time": "0003-09-25T23:48:45",
+          "officeVacancies": 201,
+          "officeCapacity": 1057,
+          "officeRegistered": 856,
+          "originalJobs": 17403,
+          "originalJobLossObserved": 2118,
+          "originalReemployedObserved": 410,
+          "originalHiredFromOutsideWork": 2702,
+          "originalDepartedWithoutObservedDeath": 3626,
+          "cashChangeRaw": 21562900
+        }
+      },
+      "humanJobsAt90": 20373,
+      "combinedJobsAt90": 20413,
+      "newAndroidResidentsAt90": 0,
+      "newAndroidJobsAt90": 0
+    }
+  },
+  "comparisons": {
+    "10対0": {
+      "officeVacancies": {
+        "a": -2,
+        "b": 19,
+        "variation": 23,
+        "status": "識別できず"
+      },
+      "originalJobs": {
+        "a": -45,
+        "b": -71,
+        "variation": 90,
+        "status": "識別できず"
+      },
+      "cashChangeRaw": {
+        "a": 23800,
+        "b": -60872,
+        "variation": 76525,
+        "status": "識別できず"
+      }
+    },
+    "100対0": {
+      "officeVacancies": {
+        "a": 23,
+        "b": -2,
+        "variation": 23,
+        "status": "識別できず"
+      },
+      "originalJobs": {
+        "a": -23,
+        "b": -42,
+        "variation": 90,
+        "status": "識別できず"
+      },
+      "cashChangeRaw": {
+        "a": 33347,
+        "b": 73577,
+        "variation": 116755,
+        "status": "識別できず"
+      }
+    },
+    "100対10": {
+      "officeVacancies": {
+        "a": 25,
+        "b": -21,
+        "variation": 23,
+        "status": "識別できず"
+      },
+      "originalJobs": {
+        "a": 22,
+        "b": 29,
+        "variation": 71,
+        "status": "識別できず"
+      },
+      "cashChangeRaw": {
+        "a": 9547,
+        "b": 134449,
+        "variation": 116755,
+        "status": "識別できず"
+      }
+    }
+  },
+  "historicalSingleRun1000": {
+    "frame": 583968,
+    "time": "0003-09-25T23:48:45",
+    "officeVacancies": 32,
+    "officeCapacity": 1084,
+    "officeRegistered": 1052,
+    "originalJobs": 17310,
+    "originalJobLossObserved": 2149,
+    "originalReemployedObserved": 430,
+    "originalHiredFromOutsideWork": 2608,
+    "originalDepartedWithoutObservedDeath": 3627,
+    "cashChangeRaw": 22050254
+  }
+}

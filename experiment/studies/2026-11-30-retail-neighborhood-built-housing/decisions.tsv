@@ -1,0 +1,4 @@
+ts	phase	decision	why	evidence	result
+2026-11-30T15:04:14.7199290Z	preflight	Limit construction to exact positions accepted by the native building preview	A valid zoning cell alone does not prove that the selected prefab fits	PROTOCOL.md and preflight-attempt-1	One bounded recovery launched
+2026-11-30T15:05:28.2706771Z	open	Read back 39 new native house IDs and zero opening occupants	Distinguish housing supply from subsequent occupancy	built-day8-built-homes.json and built-day8.jsonl	Verified
+2026-11-30T15:10:04.2085402Z	close	Verified 39 native homes completed, 37 occupied by 118 residents and zero visits at the five target shops	Physical housing growth did not on its own establish retail recovery	REPORT.md and RESULT.json	90-day comparison verified; source save and MODs verified

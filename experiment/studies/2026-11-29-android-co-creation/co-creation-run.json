@@ -1,0 +1,242 @@
+{
+  "opening": {
+    "gameTime": "0003-06-13T15:41:07",
+    "telemetryTime": "0003-06-13T15:41:07",
+    "humans": 28728,
+    "humanJobs": 16619,
+    "androids": 42,
+    "androidJobs": 18,
+    "mixedHomes": 41,
+    "mixedWorkplaces": 18,
+    "transit": 13,
+    "charging": 24,
+    "events": {
+      "commutesStarted": 0,
+      "nativeWorkArrivals": 0,
+      "nativeCommutePathFailures": 0,
+      "chargeStarts": 24,
+      "returnsStarted": 0,
+      "shopReturnsArrived": 0
+    },
+    "deliveries": {
+      "started": 0,
+      "delivered": 0,
+      "stockAdded": 0,
+      "failedLegs": 0,
+      "active": 0,
+      "stockedFactories": 1145,
+      "shopsWithSpace": 1716,
+      "observedGoodsOffers": 0
+    }
+  },
+  "end": {
+    "gameTime": "0003-06-27T23:54:57",
+    "telemetryTime": "0003-06-27T23:54:57",
+    "humans": 32826,
+    "humanJobs": 18286,
+    "androids": 42,
+    "androidJobs": 34,
+    "mixedHomes": 37,
+    "mixedWorkplaces": 34,
+    "transit": 14,
+    "charging": 0,
+    "events": {
+      "commutesStarted": 60,
+      "nativeWorkArrivals": 7,
+      "nativeCommutePathFailures": 0,
+      "chargeStarts": 28,
+      "returnsStarted": 8,
+      "shopReturnsArrived": 2
+    },
+    "deliveries": {
+      "started": 3,
+      "delivered": 3,
+      "stockAdded": 300,
+      "failedLegs": 0,
+      "active": 0,
+      "stockedFactories": 1278,
+      "shopsWithSpace": 1912,
+      "observedGoodsOffers": 12646
+    }
+  },
+  "sourceSave": "Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38",
+  "sourceSha256": "9d23d61824c4c9a88a82ce6b001b8a32e10ca6de6f537aaba9176249d03b44f0",
+  "demand": {
+    "ok": true,
+    "enabled": true,
+    "fullDemand": true,
+    "residential": 100,
+    "commercial": 100,
+    "workplace": 100,
+    "protectedAttempts": 0,
+    "overlapAttempts": 0
+  },
+  "unlimitedMoney": true,
+  "admission": {
+    "ok": true,
+    "admissions": [
+      {
+        "citizen": 528804,
+        "home": 97,
+        "unit": 207485,
+        "humanHousemates": 1
+      },
+      {
+        "citizen": 913049,
+        "home": 371,
+        "unit": 50900,
+        "humanHousemates": 2
+      },
+      {
+        "citizen": 122508,
+        "home": 2330,
+        "unit": 302137,
+        "humanHousemates": 2
+      },
+      {
+        "citizen": 270661,
+        "home": 4687,
+        "unit": 400696,
+        "humanHousemates": 1
+      },
+      {
+        "citizen": 190590,
+        "home": 5808,
+        "unit": 443908,
+        "humanHousemates": 1
+      },
+      {
+        "citizen": 1007869,
+        "home": 6717,
+        "unit": 342111,
+        "humanHousemates": 2
+      },
+      {
+        "citizen": 540668,
+        "home": 9413,
+        "unit": 420513,
+        "humanHousemates": 4
+      },
+      {
+        "citizen": 792187,
+        "home": 9842,
+        "unit": 353311,
+        "humanHousemates": 3
+      },
+      {
+        "citizen": 386658,
+        "home": 11563,
+        "unit": 328872,
+        "humanHousemates": 2
+      },
+      {
+        "citizen": 369909,
+        "home": 11973,
+        "unit": 339489,
+        "humanHousemates": 3
+      },
+      {
+        "citizen": 763228,
+        "home": 12128,
+        "unit": 176434,
+        "humanHousemates": 2
+      },
+      {
+        "citizen": 656119,
+        "home": 12868,
+        "unit": 204791,
+        "humanHousemates": 1
+      },
+      {
+        "citizen": 707898,
+        "home": 14139,
+        "unit": 381173,
+        "humanHousemates": 4
+      },
+      {
+        "citizen": 996829,
+        "home": 14269,
+        "unit": 304968,
+        "humanHousemates": 2
+      },
+      {
+        "citizen": 702752,
+        "home": 15107,
+        "unit": 60032,
+        "humanHousemates": 4
+      },
+      {
+        "citizen": 281573,
+        "home": 15297,
+        "unit": 459138,
+        "humanHousemates": 4
+      },
+      {
+        "citizen": 127548,
+        "home": 16459,
+        "unit": 30381,
+        "humanHousemates": 2
+      },
+      {
+        "citizen": 862685,
+        "home": 16662,
+        "unit": 366499,
+        "humanHousemates": 1
+      },
+      {
+        "citizen": 266242,
+        "home": 18668,
+        "unit": 520762,
+        "humanHousemates": 3
+      },
+      {
+        "citizen": 466469,
+        "home": 19114,
+        "unit": 442834,
+        "humanHousemates": 4
+      },
+      {
+        "citizen": 921438,
+        "home": 20722,
+        "unit": 287696,
+        "humanHousemates": 2
+      },
+      {
+        "citizen": 272667,
+        "home": 22601,
+        "unit": 448262,
+        "humanHousemates": 3
+      },
+      {
+        "citizen": 99668,
+        "home": 23577,
+        "unit": 323197,
+        "humanHousemates": 2
+      },
+      {
+        "citizen": 992691,
+        "home": 24328,
+        "unit": 371438,
+        "humanHousemates": 1
+      }
+    ],
+    "request": {
+      "count": 24,
+      "x": 923.613,
+      "z": -2682.576,
+      "radius": 330.0
+    }
+  },
+  "requestedGameDays": 14,
+  "journal": "co-creation-run.jsonl",
+  "stopReason": "requested game time reached",
+  "gameHours": 344.23055555555555,
+  "samples": 31,
+  "saveRequest": {
+    "ok": true,
+    "saveName": "Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38-CoCreation",
+    "path": "<USERPROFILE>\\AppData\\Local\\Colossal Order\\Cities_Skylines\\Saves\\Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38-CoCreation.crp",
+    "isSaving": true,
+    "message": "Save requested through SavePanel. Poll /state/saves until the file exists."
+  }
+}

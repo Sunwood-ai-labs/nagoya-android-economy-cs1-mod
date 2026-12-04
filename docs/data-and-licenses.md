@@ -16,6 +16,8 @@ This repository is intentionally source-first. The code and documentation are pu
 
 The historical submission PDF is a record of an earlier project state. It is not a statement that all embedded or referenced third-party material may be extracted and redistributed. An optional real-terrain bridge source, when present, is still only source code; it does not grant rights to external map data or game assets.
 
+The `experiment/` folder adds the experiment source code, scripts, reports and run logs. It does not add the starting save or the map data they need.
+
 ## External source families
 
 The following sources are referenced by the experiment notes and/or their external generation workflow. Follow the current terms at the time you obtain data:

@@ -1,0 +1,195 @@
+{
+  "現状維持": {
+    "targets": [
+      [
+        7828,
+        0,
+        "稼働",
+        "あり"
+      ],
+      [
+        8003,
+        0,
+        "稼働",
+        "あり"
+      ],
+      [
+        11373,
+        0,
+        "稼働",
+        "あり"
+      ],
+      [
+        13163,
+        0,
+        "稼働",
+        "あり"
+      ],
+      [
+        14446,
+        0,
+        "稼働",
+        "表示なし"
+      ]
+    ],
+    "targetVisits": 0,
+    "allRetailVisits": 3300,
+    "localVisits": 520,
+    "localHomes": 6,
+    "localResidents": 48,
+    "onPlotsHomes": 0,
+    "onPlotsResidents": 0,
+    "onPlotsOccupied": 0,
+    "plotsWithNewHomes": 0,
+    "newHomeIds": {},
+    "localActiveStores": 152,
+    "localWarnings": 20,
+    "localAbandonedStores": 3,
+    "humanResidents": 41321,
+    "androidResidents": 895,
+    "humanJobs": 19962,
+    "cash": 219571.96
+  },
+  "住宅用に指定": {
+    "targets": [
+      [
+        7828,
+        0,
+        "稼働",
+        "あり"
+      ],
+      [
+        8003,
+        0,
+        "稼働",
+        "表示なし"
+      ],
+      [
+        11373,
+        0,
+        "稼働",
+        "あり"
+      ],
+      [
+        13163,
+        0,
+        "稼働",
+        "あり"
+      ],
+      [
+        14446,
+        0,
+        "稼働",
+        "表示なし"
+      ]
+    ],
+    "targetVisits": 0,
+    "allRetailVisits": 3193,
+    "localVisits": 530,
+    "localHomes": 6,
+    "localResidents": 40,
+    "onPlotsHomes": 0,
+    "onPlotsResidents": 0,
+    "onPlotsOccupied": 0,
+    "plotsWithNewHomes": 0,
+    "newHomeIds": {},
+    "localActiveStores": 152,
+    "localWarnings": 16,
+    "localAbandonedStores": 3,
+    "humanResidents": 41436,
+    "androidResidents": 865,
+    "humanJobs": 20016,
+    "cash": 219553.17
+  },
+  "住宅を建設": {
+    "targets": [
+      [
+        7828,
+        0,
+        "稼働",
+        "あり"
+      ],
+      [
+        8003,
+        0,
+        "休止・消失",
+        "表示なし"
+      ],
+      [
+        11373,
+        0,
+        "稼働",
+        "あり"
+      ],
+      [
+        13163,
+        0,
+        "稼働",
+        "あり"
+      ],
+      [
+        14446,
+        0,
+        "稼働",
+        "あり"
+      ]
+    ],
+    "targetVisits": 0,
+    "allRetailVisits": 3098,
+    "localVisits": 492,
+    "localHomes": 45,
+    "localResidents": 167,
+    "onPlotsHomes": 39,
+    "onPlotsResidents": 118,
+    "onPlotsOccupied": 37,
+    "plotsWithNewHomes": 39,
+    "newHomeIds": {
+      "1091": 0,
+      "1185": 2,
+      "2657": 4,
+      "3496": 2,
+      "5806": 2,
+      "6367": 3,
+      "7003": 4,
+      "7768": 3,
+      "10079": 2,
+      "10852": 3,
+      "11903": 3,
+      "13219": 3,
+      "13411": 5,
+      "17073": 3,
+      "17219": 3,
+      "18131": 3,
+      "19206": 4,
+      "21992": 4,
+      "25068": 3,
+      "25801": 3,
+      "27252": 4,
+      "27295": 3,
+      "27750": 5,
+      "30346": 3,
+      "31134": 2,
+      "33710": 4,
+      "35507": 2,
+      "36450": 0,
+      "36703": 4,
+      "37383": 5,
+      "38286": 5,
+      "39776": 3,
+      "40458": 5,
+      "42631": 2,
+      "43719": 4,
+      "43842": 3,
+      "46856": 2,
+      "47048": 2,
+      "47904": 1
+    },
+    "localActiveStores": 151,
+    "localWarnings": 21,
+    "localAbandonedStores": 2,
+    "humanResidents": 41416,
+    "androidResidents": 895,
+    "humanJobs": 19777,
+    "cash": 220126.82
+  }
+}

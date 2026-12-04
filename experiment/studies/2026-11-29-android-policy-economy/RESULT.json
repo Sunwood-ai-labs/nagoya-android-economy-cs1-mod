@@ -1,0 +1,766 @@
+{
+  "control": {
+    "case": "control",
+    "source": "8c8db2e044bf321e70911f0c463f5dd00e99d66fa0a58eccef0c86a5ff79f9ee",
+    "protocol": "3e72d83b0d12b3f9a702371feee3a8abf9b8f87cd2c0bba93d3d8556d36160a6",
+    "birthEducation": {},
+    "birthShifts": {},
+    "humanResidents": 42039,
+    "humanJobs": 20168,
+    "androidNewJobs": 0,
+    "androidNightWorkers": 0,
+    "nightArrivalsAmongRemaining": 0,
+    "transfers": {
+      "allHoursCompleted": 4,
+      "allHoursStockAdded": 400,
+      "nightCompleted": 2,
+      "nightStockAdded": 200,
+      "completeTimeBreakdown": true
+    },
+    "nightHiring": {
+      "nightVacancyPolicy": false,
+      "nightHireCandidates": 0,
+      "rejectedNightHires": 0
+    },
+    "days": {
+      "30": {
+        "gameDays": 30.00122685185185,
+        "cashGain": 100567.6,
+        "taxAndTransitSnapshot": 55017.4,
+        "people": {
+          "openingHumans": 32826,
+          "openingEmployed": 18286,
+          "employedAmongOpeningHumans": 18306,
+          "openingJobAtCheckpoint": 16656,
+          "leftResidentCohortWithoutObservedDeath": 3492,
+          "observedDeaths": 214,
+          "releasedIds": 3471,
+          "peopleObservedLosingJob": 616,
+          "peopleReemployedAfterObservedLoss": 139,
+          "peopleFirstHiredFromOpeningWithoutWork": 1945,
+          "hireEvents": 2086,
+          "lossEvents": 635,
+          "directWorkplaceChanges": 77,
+          "reemploymentGapFrames": 596115,
+          "framesPerGameDay": 585
+        },
+        "workerWarnings": 0,
+        "educatedWarnings": 0,
+        "jobs": 18658,
+        "vacancies": 686,
+        "sectors": {
+          "industrial": {
+            "sites": 1432,
+            "capacity": 10238,
+            "registeredWorkers": 10146,
+            "vacancies": 92,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "commercial": {
+            "sites": 2337,
+            "capacity": 8082,
+            "registeredWorkers": 7710,
+            "vacancies": 372,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "office": {
+            "sites": 386,
+            "capacity": 1024,
+            "registeredWorkers": 802,
+            "vacancies": 222,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          }
+        }
+      },
+      "60": {
+        "gameDays": 60.00244212962963,
+        "cashGain": 167273.36,
+        "taxAndTransitSnapshot": 48202.38,
+        "people": {
+          "openingHumans": 32826,
+          "openingEmployed": 18286,
+          "employedAmongOpeningHumans": 17945,
+          "openingJobAtCheckpoint": 15865,
+          "leftResidentCohortWithoutObservedDeath": 3530,
+          "observedDeaths": 481,
+          "releasedIds": 3652,
+          "peopleObservedLosingJob": 1272,
+          "peopleReemployedAfterObservedLoss": 217,
+          "peopleFirstHiredFromOpeningWithoutWork": 2354,
+          "hireEvents": 2576,
+          "lossEvents": 1304,
+          "directWorkplaceChanges": 144,
+          "reemploymentGapFrames": 1389980,
+          "framesPerGameDay": 585
+        },
+        "workerWarnings": 0,
+        "educatedWarnings": 0,
+        "jobs": 18873,
+        "vacancies": 568,
+        "sectors": {
+          "industrial": {
+            "sites": 1471,
+            "capacity": 10533,
+            "registeredWorkers": 10481,
+            "vacancies": 52,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "commercial": {
+            "sites": 2305,
+            "capacity": 7849,
+            "registeredWorkers": 7561,
+            "vacancies": 288,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "office": {
+            "sites": 401,
+            "capacity": 1059,
+            "registeredWorkers": 831,
+            "vacancies": 228,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          }
+        }
+      },
+      "90": {
+        "gameDays": 90.00366898148148,
+        "cashGain": 214737.35,
+        "taxAndTransitSnapshot": 44844.21,
+        "people": {
+          "openingHumans": 32826,
+          "openingEmployed": 18286,
+          "employedAmongOpeningHumans": 17267,
+          "openingJobAtCheckpoint": 14774,
+          "leftResidentCohortWithoutObservedDeath": 3626,
+          "observedDeaths": 826,
+          "releasedIds": 3948,
+          "peopleObservedLosingJob": 2207,
+          "peopleReemployedAfterObservedLoss": 427,
+          "peopleFirstHiredFromOpeningWithoutWork": 2676,
+          "hireEvents": 3117,
+          "lossEvents": 2265,
+          "directWorkplaceChanges": 227,
+          "reemploymentGapFrames": 4123100,
+          "framesPerGameDay": 585
+        },
+        "workerWarnings": 0,
+        "educatedWarnings": 0,
+        "jobs": 18629,
+        "vacancies": 522,
+        "sectors": {
+          "industrial": {
+            "sites": 1496,
+            "capacity": 10625,
+            "registeredWorkers": 10584,
+            "vacancies": 41,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "commercial": {
+            "sites": 2240,
+            "capacity": 7431,
+            "registeredWorkers": 7173,
+            "vacancies": 258,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "office": {
+            "sites": 412,
+            "capacity": 1095,
+            "registeredWorkers": 872,
+            "vacancies": 223,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          }
+        }
+      }
+    },
+    "androidWorkplaceSectors": {},
+    "androidSnapshotFrameOffset": 3
+  },
+  "legacy": {
+    "case": "legacy",
+    "source": "8c8db2e044bf321e70911f0c463f5dd00e99d66fa0a58eccef0c86a5ff79f9ee",
+    "protocol": "3e72d83b0d12b3f9a702371feee3a8abf9b8f87cd2c0bba93d3d8556d36160a6",
+    "birthEducation": {
+      "Uneducated": 1000
+    },
+    "birthShifts": {
+      "day": 504,
+      "night": 496
+    },
+    "humanResidents": 41318,
+    "humanJobs": 19427,
+    "androidNewJobs": 666,
+    "androidNightWorkers": 32,
+    "nightArrivalsAmongRemaining": 41,
+    "transfers": {
+      "allHoursCompleted": 44,
+      "allHoursStockAdded": 4356,
+      "nightCompleted": 15,
+      "nightStockAdded": 1500,
+      "completeTimeBreakdown": true
+    },
+    "nightHiring": {
+      "nightVacancyPolicy": false,
+      "nightHireCandidates": 0,
+      "rejectedNightHires": 0
+    },
+    "days": {
+      "30": {
+        "gameDays": 30.00122685185185,
+        "cashGain": 102968.19,
+        "taxAndTransitSnapshot": 55339.38,
+        "people": {
+          "openingHumans": 32826,
+          "openingEmployed": 18286,
+          "employedAmongOpeningHumans": 18051,
+          "openingJobAtCheckpoint": 16646,
+          "leftResidentCohortWithoutObservedDeath": 3482,
+          "observedDeaths": 221,
+          "releasedIds": 3464,
+          "peopleObservedLosingJob": 619,
+          "peopleReemployedAfterObservedLoss": 103,
+          "peopleFirstHiredFromOpeningWithoutWork": 1687,
+          "hireEvents": 1792,
+          "lossEvents": 629,
+          "directWorkplaceChanges": 87,
+          "reemploymentGapFrames": 418860,
+          "framesPerGameDay": 585
+        },
+        "workerWarnings": 0,
+        "educatedWarnings": 0,
+        "jobs": 18557,
+        "vacancies": 713,
+        "sectors": {
+          "industrial": {
+            "sites": 1425,
+            "capacity": 10117,
+            "registeredWorkers": 10000,
+            "vacancies": 117,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "commercial": {
+            "sites": 2340,
+            "capacity": 8116,
+            "registeredWorkers": 7759,
+            "vacancies": 357,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "office": {
+            "sites": 391,
+            "capacity": 1037,
+            "registeredWorkers": 798,
+            "vacancies": 239,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          }
+        }
+      },
+      "60": {
+        "gameDays": 60.00244212962963,
+        "cashGain": 169635.31,
+        "taxAndTransitSnapshot": 48229.96,
+        "people": {
+          "openingHumans": 32826,
+          "openingEmployed": 18286,
+          "employedAmongOpeningHumans": 17756,
+          "openingJobAtCheckpoint": 15881,
+          "leftResidentCohortWithoutObservedDeath": 3522,
+          "observedDeaths": 494,
+          "releasedIds": 3645,
+          "peopleObservedLosingJob": 1243,
+          "peopleReemployedAfterObservedLoss": 204,
+          "peopleFirstHiredFromOpeningWithoutWork": 2091,
+          "hireEvents": 2300,
+          "lossEvents": 1263,
+          "directWorkplaceChanges": 158,
+          "reemploymentGapFrames": 1563120,
+          "framesPerGameDay": 585
+        },
+        "workerWarnings": 0,
+        "educatedWarnings": 0,
+        "jobs": 18929,
+        "vacancies": 575,
+        "sectors": {
+          "industrial": {
+            "sites": 1474,
+            "capacity": 10553,
+            "registeredWorkers": 10515,
+            "vacancies": 38,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "commercial": {
+            "sites": 2304,
+            "capacity": 7886,
+            "registeredWorkers": 7584,
+            "vacancies": 302,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "office": {
+            "sites": 402,
+            "capacity": 1065,
+            "registeredWorkers": 830,
+            "vacancies": 235,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          }
+        }
+      },
+      "90": {
+        "gameDays": 90.00366898148148,
+        "cashGain": 216752.11,
+        "taxAndTransitSnapshot": 44722.63,
+        "people": {
+          "openingHumans": 32826,
+          "openingEmployed": 18286,
+          "employedAmongOpeningHumans": 17053,
+          "openingJobAtCheckpoint": 14756,
+          "leftResidentCohortWithoutObservedDeath": 3663,
+          "observedDeaths": 838,
+          "releasedIds": 3990,
+          "peopleObservedLosingJob": 2169,
+          "peopleReemployedAfterObservedLoss": 379,
+          "peopleFirstHiredFromOpeningWithoutWork": 2471,
+          "hireEvents": 2862,
+          "lossEvents": 2211,
+          "directWorkplaceChanges": 217,
+          "reemploymentGapFrames": 3705975,
+          "framesPerGameDay": 585
+        },
+        "workerWarnings": 0,
+        "educatedWarnings": 0,
+        "jobs": 18666,
+        "vacancies": 558,
+        "sectors": {
+          "industrial": {
+            "sites": 1500,
+            "capacity": 10590,
+            "registeredWorkers": 10531,
+            "vacancies": 59,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "commercial": {
+            "sites": 2249,
+            "capacity": 7539,
+            "registeredWorkers": 7261,
+            "vacancies": 278,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "office": {
+            "sites": 414,
+            "capacity": 1095,
+            "registeredWorkers": 874,
+            "vacancies": 221,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          }
+        }
+      }
+    },
+    "androidWorkplaceSectors": {
+      "Commercial": 280,
+      "Industrial": 357,
+      "Office": 20,
+      "Other or unavailable": 9
+    },
+    "androidSnapshotFrameOffset": 3
+  },
+  "higher": {
+    "case": "higher",
+    "source": "8c8db2e044bf321e70911f0c463f5dd00e99d66fa0a58eccef0c86a5ff79f9ee",
+    "protocol": "3e72d83b0d12b3f9a702371feee3a8abf9b8f87cd2c0bba93d3d8556d36160a6",
+    "birthEducation": {
+      "ThreeSchools": 1000
+    },
+    "birthShifts": {
+      "day": 504,
+      "night": 496
+    },
+    "humanResidents": 41385,
+    "humanJobs": 20061,
+    "androidNewJobs": 817,
+    "androidNightWorkers": 45,
+    "nightArrivalsAmongRemaining": 78,
+    "transfers": {
+      "allHoursCompleted": 45,
+      "allHoursStockAdded": 4480,
+      "nightCompleted": 18,
+      "nightStockAdded": 1800,
+      "completeTimeBreakdown": true
+    },
+    "nightHiring": {
+      "nightVacancyPolicy": false,
+      "nightHireCandidates": 0,
+      "rejectedNightHires": 0
+    },
+    "days": {
+      "30": {
+        "gameDays": 30.00122685185185,
+        "cashGain": 103742.57,
+        "taxAndTransitSnapshot": 55579.53,
+        "people": {
+          "openingHumans": 32826,
+          "openingEmployed": 18286,
+          "employedAmongOpeningHumans": 18182,
+          "openingJobAtCheckpoint": 16660,
+          "leftResidentCohortWithoutObservedDeath": 3475,
+          "observedDeaths": 214,
+          "releasedIds": 3446,
+          "peopleObservedLosingJob": 623,
+          "peopleReemployedAfterObservedLoss": 119,
+          "peopleFirstHiredFromOpeningWithoutWork": 1808,
+          "hireEvents": 1929,
+          "lossEvents": 631,
+          "directWorkplaceChanges": 79,
+          "reemploymentGapFrames": 570375,
+          "framesPerGameDay": 585
+        },
+        "workerWarnings": 0,
+        "educatedWarnings": 0,
+        "jobs": 19038,
+        "vacancies": 163,
+        "sectors": {
+          "industrial": {
+            "sites": 1427,
+            "capacity": 10072,
+            "registeredWorkers": 10016,
+            "vacancies": 56,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "commercial": {
+            "sites": 2338,
+            "capacity": 8099,
+            "registeredWorkers": 8019,
+            "vacancies": 80,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "office": {
+            "sites": 388,
+            "capacity": 1030,
+            "registeredWorkers": 1003,
+            "vacancies": 27,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          }
+        }
+      },
+      "60": {
+        "gameDays": 60.00244212962963,
+        "cashGain": 171566.08,
+        "taxAndTransitSnapshot": 48520.57,
+        "people": {
+          "openingHumans": 32826,
+          "openingEmployed": 18286,
+          "employedAmongOpeningHumans": 17915,
+          "openingJobAtCheckpoint": 15908,
+          "leftResidentCohortWithoutObservedDeath": 3508,
+          "observedDeaths": 461,
+          "releasedIds": 3619,
+          "peopleObservedLosingJob": 1240,
+          "peopleReemployedAfterObservedLoss": 218,
+          "peopleFirstHiredFromOpeningWithoutWork": 2234,
+          "hireEvents": 2458,
+          "lossEvents": 1264,
+          "directWorkplaceChanges": 147,
+          "reemploymentGapFrames": 1584785,
+          "framesPerGameDay": 585
+        },
+        "workerWarnings": 0,
+        "educatedWarnings": 0,
+        "jobs": 19402,
+        "vacancies": 166,
+        "sectors": {
+          "industrial": {
+            "sites": 1480,
+            "capacity": 10619,
+            "registeredWorkers": 10521,
+            "vacancies": 98,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "commercial": {
+            "sites": 2306,
+            "capacity": 7901,
+            "registeredWorkers": 7856,
+            "vacancies": 45,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "office": {
+            "sites": 396,
+            "capacity": 1048,
+            "registeredWorkers": 1025,
+            "vacancies": 23,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          }
+        }
+      },
+      "90": {
+        "gameDays": 90.00366898148148,
+        "cashGain": 220502.54,
+        "taxAndTransitSnapshot": 45222.07,
+        "people": {
+          "openingHumans": 32826,
+          "openingEmployed": 18286,
+          "employedAmongOpeningHumans": 17310,
+          "openingJobAtCheckpoint": 14830,
+          "leftResidentCohortWithoutObservedDeath": 3627,
+          "observedDeaths": 799,
+          "releasedIds": 3942,
+          "peopleObservedLosingJob": 2149,
+          "peopleReemployedAfterObservedLoss": 430,
+          "peopleFirstHiredFromOpeningWithoutWork": 2608,
+          "hireEvents": 3050,
+          "lossEvents": 2198,
+          "directWorkplaceChanges": 209,
+          "reemploymentGapFrames": 4113155,
+          "framesPerGameDay": 585
+        },
+        "workerWarnings": 0,
+        "educatedWarnings": 0,
+        "jobs": 19288,
+        "vacancies": 143,
+        "sectors": {
+          "industrial": {
+            "sites": 1508,
+            "capacity": 10801,
+            "registeredWorkers": 10735,
+            "vacancies": 66,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "commercial": {
+            "sites": 2254,
+            "capacity": 7546,
+            "registeredWorkers": 7501,
+            "vacancies": 45,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "office": {
+            "sites": 403,
+            "capacity": 1084,
+            "registeredWorkers": 1052,
+            "vacancies": 32,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          }
+        }
+      }
+    },
+    "androidWorkplaceSectors": {
+      "Office": 215,
+      "Commercial": 385,
+      "Other or unavailable": 84,
+      "Industrial": 133
+    },
+    "androidSnapshotFrameOffset": 3
+  },
+  "night": {
+    "case": "night",
+    "source": "8c8db2e044bf321e70911f0c463f5dd00e99d66fa0a58eccef0c86a5ff79f9ee",
+    "protocol": "3e72d83b0d12b3f9a702371feee3a8abf9b8f87cd2c0bba93d3d8556d36160a6",
+    "birthEducation": {
+      "ThreeSchools": 1000
+    },
+    "birthShifts": {
+      "night": 1000
+    },
+    "humanResidents": 41249,
+    "humanJobs": 20009,
+    "androidNewJobs": 723,
+    "androidNightWorkers": 84,
+    "nightArrivalsAmongRemaining": 124,
+    "transfers": {
+      "allHoursCompleted": 24,
+      "allHoursStockAdded": 2316,
+      "nightCompleted": 9,
+      "nightStockAdded": 900,
+      "completeTimeBreakdown": true
+    },
+    "nightHiring": {
+      "nightVacancyPolicy": true,
+      "nightHireCandidates": 851,
+      "rejectedNightHires": 1226
+    },
+    "days": {
+      "30": {
+        "gameDays": 30.00122685185185,
+        "cashGain": 103651.98,
+        "taxAndTransitSnapshot": 55549.19,
+        "people": {
+          "openingHumans": 32826,
+          "openingEmployed": 18286,
+          "employedAmongOpeningHumans": 18257,
+          "openingJobAtCheckpoint": 16670,
+          "leftResidentCohortWithoutObservedDeath": 3470,
+          "observedDeaths": 206,
+          "releasedIds": 3436,
+          "peopleObservedLosingJob": 634,
+          "peopleReemployedAfterObservedLoss": 137,
+          "peopleFirstHiredFromOpeningWithoutWork": 1915,
+          "hireEvents": 2054,
+          "lossEvents": 648,
+          "directWorkplaceChanges": 83,
+          "reemploymentGapFrames": 606060,
+          "framesPerGameDay": 585
+        },
+        "workerWarnings": 2,
+        "educatedWarnings": 0,
+        "jobs": 19104,
+        "vacancies": 203,
+        "sectors": {
+          "industrial": {
+            "sites": 1425,
+            "capacity": 10185,
+            "registeredWorkers": 10119,
+            "vacancies": 66,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "commercial": {
+            "sites": 2337,
+            "capacity": 8089,
+            "registeredWorkers": 7987,
+            "vacancies": 102,
+            "workerWarnings": 2,
+            "educatedWorkerWarnings": 0
+          },
+          "office": {
+            "sites": 387,
+            "capacity": 1033,
+            "registeredWorkers": 998,
+            "vacancies": 35,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          }
+        }
+      },
+      "60": {
+        "gameDays": 60.00244212962963,
+        "cashGain": 171733.67,
+        "taxAndTransitSnapshot": 48617.39,
+        "people": {
+          "openingHumans": 32826,
+          "openingEmployed": 18286,
+          "employedAmongOpeningHumans": 17974,
+          "openingJobAtCheckpoint": 15917,
+          "leftResidentCohortWithoutObservedDeath": 3500,
+          "observedDeaths": 462,
+          "releasedIds": 3608,
+          "peopleObservedLosingJob": 1253,
+          "peopleReemployedAfterObservedLoss": 233,
+          "peopleFirstHiredFromOpeningWithoutWork": 2335,
+          "hireEvents": 2577,
+          "lossEvents": 1284,
+          "directWorkplaceChanges": 165,
+          "reemploymentGapFrames": 1694170,
+          "framesPerGameDay": 585
+        },
+        "workerWarnings": 0,
+        "educatedWarnings": 0,
+        "jobs": 19456,
+        "vacancies": 139,
+        "sectors": {
+          "industrial": {
+            "sites": 1475,
+            "capacity": 10656,
+            "registeredWorkers": 10582,
+            "vacancies": 74,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "commercial": {
+            "sites": 2306,
+            "capacity": 7877,
+            "registeredWorkers": 7838,
+            "vacancies": 39,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "office": {
+            "sites": 396,
+            "capacity": 1062,
+            "registeredWorkers": 1036,
+            "vacancies": 26,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          }
+        }
+      },
+      "90": {
+        "gameDays": 90.00366898148148,
+        "cashGain": 220334.36,
+        "taxAndTransitSnapshot": 44978.25,
+        "people": {
+          "openingHumans": 32826,
+          "openingEmployed": 18286,
+          "employedAmongOpeningHumans": 17298,
+          "openingJobAtCheckpoint": 14786,
+          "leftResidentCohortWithoutObservedDeath": 3600,
+          "observedDeaths": 841,
+          "releasedIds": 3924,
+          "peopleObservedLosingJob": 2202,
+          "peopleReemployedAfterObservedLoss": 448,
+          "peopleFirstHiredFromOpeningWithoutWork": 2682,
+          "hireEvents": 3145,
+          "lossEvents": 2255,
+          "directWorkplaceChanges": 251,
+          "reemploymentGapFrames": 4086820,
+          "framesPerGameDay": 585
+        },
+        "workerWarnings": 0,
+        "educatedWarnings": 0,
+        "jobs": 19175,
+        "vacancies": 139,
+        "sectors": {
+          "industrial": {
+            "sites": 1493,
+            "capacity": 10724,
+            "registeredWorkers": 10669,
+            "vacancies": 55,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "commercial": {
+            "sites": 2254,
+            "capacity": 7499,
+            "registeredWorkers": 7433,
+            "vacancies": 66,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          },
+          "office": {
+            "sites": 409,
+            "capacity": 1091,
+            "registeredWorkers": 1073,
+            "vacancies": 18,
+            "workerWarnings": 0,
+            "educatedWorkerWarnings": 0
+          }
+        }
+      }
+    },
+    "androidWorkplaceSectors": {
+      "Commercial": 382,
+      "Industrial": 115,
+      "Office": 226
+    },
+    "androidSnapshotFrameOffset": 3
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "phase": "run",
+  "utc": "2026-11-29T09:49:38.7501924Z",
+  "pid": 77208,
+  "save": "Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38",
+  "sha256": "9D23D61824C4C9A88A82CE6B001B8A32E10CA6DE6F537AABA9176249D03B44F0",
+  "flags": [
+    "-nagoya-real-terrain",
+    "-nagoya-custom-arterial",
+    "-nagoya-real-scale-trial",
+    "-noWorkshop",
+    "-screen-width",
+    "1600",
+    "-screen-height",
+    "900",
+    "-screen-fullscreen",
+    "0",
+    "-nagoya-full-extent",
+    "-nagoya-playable",
+    "-nagoya-plateau-landmarks",
+    "-nagoya-jr-station",
+    "-nagoya-unlimited-utilities",
+    "-nagoya-coexistence",
+    "-nagoya-play-save=Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38",
+    "-nagoya-co-creation"
+  ],
+  "previousGameTime": "0003-06-27T22:09:13",
+  "bridge": "62582031C5692FD222F7FAD572D5AF6E34418BBDAFC0D4AA758D33BEE154BA2E",
+  "android": "737D0C0B736F71C9E2BF24993D2C1340374561C4FDE9944E0C1BB38520326D31"
+}

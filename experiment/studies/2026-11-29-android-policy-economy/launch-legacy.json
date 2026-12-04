@@ -1,0 +1,32 @@
+{
+  "case": "legacy",
+  "pid": 33784,
+  "utc": "2026-11-29T13:09:08.7778154Z",
+  "save": "Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38-CoCreation",
+  "sha256": "8c8db2e044bf321e70911f0c463f5dd00e99d66fa0a58eccef0c86a5ff79f9ee",
+  "android": "F33548171116F044E5C028DB857E669EAE7BC82D32710D82ACE798C1A8B247A7",
+  "bridge": "5141DFC1BA422566ECB5605A42CCAC8D2C8905B03E4C9865AF3E2F64E77764B5",
+  "flags": [
+    "-nagoya-real-terrain",
+    "-nagoya-custom-arterial",
+    "-nagoya-real-scale-trial",
+    "-noWorkshop",
+    "-screen-width",
+    "1600",
+    "-screen-height",
+    "900",
+    "-screen-fullscreen",
+    "0",
+    "-nagoya-full-extent",
+    "-nagoya-playable",
+    "-nagoya-plateau-landmarks",
+    "-nagoya-jr-station",
+    "-nagoya-unlimited-utilities",
+    "-nagoya-coexistence",
+    "-nagoya-play-save=Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38-CoCreation",
+    "-nagoya-co-creation",
+    "-nagoya-citywide-economy",
+    "-nagoya-android-shift-night"
+  ],
+  "protocolSha256": "3e72d83b0d12b3f9a702371feee3a8abf9b8f87cd2c0bba93d3d8556d36160a6"
+}

@@ -1,0 +1,864 @@
+{
+  "sourceSHA256": "8c8db2e044bf321e70911f0c463f5dd00e99d66fa0a58eccef0c86a5ff79f9ee",
+  "protocolSHA256": "9f9a373e4c5c39917a2fc6eacb50b04370d3aa5be0cf712ce639340c9bfa6d83",
+  "cases": {
+    "a-day8": {
+      "pid": 36924,
+      "utc": "2026-11-30T14:08:17.3506773Z",
+      "openingHumans": 32826,
+      "openingAndroids": 1042,
+      "closingAndroids": 887,
+      "openingSites": {
+        "industrial": {
+          "sites": 1342,
+          "capacity": 9465,
+          "registeredWorkers": 9172,
+          "vacancies": 293,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2307,
+          "capacity": 8018,
+          "registeredWorkers": 7446,
+          "vacancies": 572,
+          "workerWarnings": 1,
+          "educatedWorkerWarnings": 0
+        },
+        "office": {
+          "sites": 368,
+          "capacity": 981,
+          "registeredWorkers": 734,
+          "vacancies": 247,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        }
+      },
+      "closingSites": {
+        "industrial": {
+          "sites": 1497,
+          "capacity": 10783,
+          "registeredWorkers": 10721,
+          "vacancies": 62,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2249,
+          "capacity": 7482,
+          "registeredWorkers": 7451,
+          "vacancies": 31,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "office": {
+          "sites": 415,
+          "capacity": 1118,
+          "registeredWorkers": 1085,
+          "vacancies": 33,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        }
+      },
+      "buildingCensus": null,
+      "schedule": "day",
+      "hours": 8,
+      "block": "a",
+      "existingNight": 0,
+      "newNight": 0,
+      "days": {
+        "30": {
+          "frame": 548858,
+          "time": "0003-07-27T23:45:14",
+          "cash": 10367693,
+          "openingHumanJobs": 18200,
+          "humanLostRegistration": 621,
+          "humanReemployment": 116,
+          "humanFirstHired": 1819,
+          "humanDeparted": 3465
+        },
+        "60": {
+          "frame": 566413,
+          "time": "0003-08-26T23:46:59",
+          "cash": 17185236,
+          "openingHumanJobs": 17859,
+          "humanLostRegistration": 1295,
+          "humanReemployment": 211,
+          "humanFirstHired": 2221,
+          "humanDeparted": 3485
+        },
+        "90": {
+          "frame": 583968,
+          "time": "0003-09-25T23:48:45",
+          "cash": 22065840,
+          "openingHumanJobs": 17330,
+          "humanLostRegistration": 2209,
+          "humanReemployment": 450,
+          "humanFirstHired": 2621,
+          "humanDeparted": 3550
+        }
+      },
+      "completedDeliveries": 38,
+      "nightDeliveries": 0,
+      "stock": 3701,
+      "nightStock": 0,
+      "dayStock": 3701,
+      "humanJobs": 20075,
+      "humanResidents": 41328,
+      "newAndroidJobs": 841,
+      "newAndroidResidents": 845,
+      "newAndroidNightArrivals": 0,
+      "openingHumanJobs": 17330,
+      "cash": 22065840,
+      "closedArrivals": 16,
+      "closedPotentialStock": 1600
+    },
+    "a-mixed8": {
+      "pid": 31336,
+      "utc": "2026-11-30T14:14:48.5467571Z",
+      "openingHumans": 32826,
+      "openingAndroids": 1042,
+      "closingAndroids": 864,
+      "openingSites": {
+        "industrial": {
+          "sites": 1342,
+          "capacity": 9465,
+          "registeredWorkers": 9172,
+          "vacancies": 293,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2307,
+          "capacity": 8018,
+          "registeredWorkers": 7446,
+          "vacancies": 572,
+          "workerWarnings": 1,
+          "educatedWorkerWarnings": 0
+        },
+        "office": {
+          "sites": 368,
+          "capacity": 981,
+          "registeredWorkers": 734,
+          "vacancies": 247,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        }
+      },
+      "closingSites": {
+        "industrial": {
+          "sites": 1487,
+          "capacity": 10619,
+          "registeredWorkers": 10565,
+          "vacancies": 54,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2250,
+          "capacity": 7475,
+          "registeredWorkers": 7438,
+          "vacancies": 37,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "office": {
+          "sites": 413,
+          "capacity": 1108,
+          "registeredWorkers": 1076,
+          "vacancies": 32,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        }
+      },
+      "buildingCensus": null,
+      "schedule": "mixed",
+      "hours": 8,
+      "block": "a",
+      "existingNight": 21,
+      "newNight": 496,
+      "days": {
+        "30": {
+          "frame": 548858,
+          "time": "0003-07-27T23:45:14",
+          "cash": 10341962,
+          "openingHumanJobs": 18121,
+          "humanLostRegistration": 637,
+          "humanReemployment": 101,
+          "humanFirstHired": 1808,
+          "humanDeparted": 3469
+        },
+        "60": {
+          "frame": 566413,
+          "time": "0003-08-26T23:46:59",
+          "cash": 17115411,
+          "openingHumanJobs": 17790,
+          "humanLostRegistration": 1293,
+          "humanReemployment": 196,
+          "humanFirstHired": 2227,
+          "humanDeparted": 3506
+        },
+        "90": {
+          "frame": 583968,
+          "time": "0003-09-25T23:48:45",
+          "cash": 21962711,
+          "openingHumanJobs": 17193,
+          "humanLostRegistration": 2253,
+          "humanReemployment": 430,
+          "humanFirstHired": 2616,
+          "humanDeparted": 3581
+        }
+      },
+      "completedDeliveries": 21,
+      "nightDeliveries": 0,
+      "stock": 2073,
+      "nightStock": 0,
+      "dayStock": 2073,
+      "humanJobs": 19904,
+      "humanResidents": 41493,
+      "newAndroidJobs": 817,
+      "newAndroidResidents": 823,
+      "newAndroidNightArrivals": 53,
+      "openingHumanJobs": 17193,
+      "cash": 21962711,
+      "closedArrivals": 12,
+      "closedPotentialStock": 1200
+    },
+    "b-mixed8": {
+      "pid": 76064,
+      "utc": "2026-11-30T14:20:51.8816450Z",
+      "openingHumans": 32826,
+      "openingAndroids": 1042,
+      "closingAndroids": 853,
+      "openingSites": {
+        "industrial": {
+          "sites": 1342,
+          "capacity": 9465,
+          "registeredWorkers": 9172,
+          "vacancies": 293,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2307,
+          "capacity": 8018,
+          "registeredWorkers": 7446,
+          "vacancies": 572,
+          "workerWarnings": 1,
+          "educatedWorkerWarnings": 0
+        },
+        "office": {
+          "sites": 368,
+          "capacity": 981,
+          "registeredWorkers": 734,
+          "vacancies": 247,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        }
+      },
+      "closingSites": {
+        "industrial": {
+          "sites": 1502,
+          "capacity": 10756,
+          "registeredWorkers": 10715,
+          "vacancies": 41,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2244,
+          "capacity": 7438,
+          "registeredWorkers": 7402,
+          "vacancies": 36,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "office": {
+          "sites": 410,
+          "capacity": 1083,
+          "registeredWorkers": 1061,
+          "vacancies": 22,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        }
+      },
+      "buildingCensus": {
+        "opening": {
+          "frame": 531303,
+          "map": "Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38-CoCreation",
+          "total": 10826,
+          "services": {
+            "Industrial": {
+              "all": 1372,
+              "completedActive": 1342,
+              "abandoned": 1,
+              "levels": {
+                "Level1": 1372
+              },
+              "problems": {
+                "Crime": 11,
+                "Garbage": 48,
+                "NoPlaceforGoods, FatalProblem": 1,
+                "Crime, MajorProblem": 3,
+                "Garbage, Crime": 2,
+                "Fire, FatalProblem": 1,
+                "Fire": 1
+              }
+            },
+            "Commercial": {
+              "all": 2400,
+              "completedActive": 2307,
+              "abandoned": 3,
+              "levels": {
+                "Level1": 2376,
+                "Level2": 24
+              },
+              "problems": {
+                "Crime": 21,
+                "NoCustomers, FatalProblem": 3,
+                "Crime, MajorProblem": 8,
+                "Fire, FatalProblem": 1,
+                "NoWorkers": 1,
+                "NoCustomers, MajorProblem": 1,
+                "Death": 1,
+                "NoCustomers": 1
+              }
+            },
+            "Residential": {
+              "all": 6677,
+              "completedActive": 6489,
+              "abandoned": 0,
+              "levels": {
+                "Level1": 6455,
+                "Level2": 212,
+                "Level3": 10
+              },
+              "problems": {
+                "Pollution": 36,
+                "Crime": 45,
+                "Garbage": 16,
+                "Crime, MajorProblem": 8,
+                "Noise": 4,
+                "Death": 2,
+                "Noise, MajorProblem": 1,
+                "Garbage, Crime": 1,
+                "Fire, MajorProblem": 1,
+                "Pollution, MajorProblem": 1
+              }
+            },
+            "Office": {
+              "all": 377,
+              "completedActive": 368,
+              "abandoned": 0,
+              "levels": {
+                "Level1": 374,
+                "Level2": 3
+              },
+              "problems": {
+                "Crime": 1
+              }
+            }
+          }
+        },
+        "closing": {
+          "frame": 583971,
+          "map": "Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38-CoCreation",
+          "total": 11153,
+          "services": {
+            "Industrial": {
+              "all": 1550,
+              "completedActive": 1502,
+              "abandoned": 33,
+              "levels": {
+                "Level1": 1550
+              },
+              "problems": {
+                "Crime": 69,
+                "Garbage, Crime": 79,
+                "Crime, FatalProblem": 26,
+                "Garbage, MajorProblem": 14,
+                "Garbage": 204,
+                "Fire, FatalProblem": 6,
+                "Crime, MajorProblem": 28,
+                "NoPlaceforGoods, FatalProblem": 1,
+                "Garbage, FatalProblem": 5,
+                "Garbage, Crime, MajorProblem": 3,
+                "Death, MajorProblem": 1,
+                "Garbage, Crime, FatalProblem": 1
+              }
+            },
+            "Commercial": {
+              "all": 2358,
+              "completedActive": 2244,
+              "abandoned": 45,
+              "levels": {
+                "Level1": 2328,
+                "Level2": 30
+              },
+              "problems": {
+                "Crime": 62,
+                "Death": 11,
+                "Crime, NoCustomers": 5,
+                "NoCustomers, FatalProblem": 11,
+                "Crime, MajorProblem": 29,
+                "Crime, FatalProblem": 33,
+                "Death, MajorProblem": 8,
+                "NoCustomers, MajorProblem": 17,
+                "Fire, FatalProblem": 4,
+                "NoCustomers": 51,
+                "Death, FatalProblem": 1,
+                "Crime, NoCustomers, MajorProblem": 1
+              }
+            },
+            "Residential": {
+              "all": 6829,
+              "completedActive": 6785,
+              "abandoned": 25,
+              "levels": {
+                "Level2": 280,
+                "Level1": 6536,
+                "Level3": 13
+              },
+              "problems": {
+                "Death": 70,
+                "Crime": 426,
+                "Crime, MajorProblem": 131,
+                "Pollution": 54,
+                "Pollution, MajorProblem": 16,
+                "Garbage": 252,
+                "Pollution, Death": 10,
+                "Garbage, Crime": 141,
+                "Death, FatalProblem": 20,
+                "Fire, MajorProblem": 2,
+                "Garbage, Crime, Death": 13,
+                "Death, MajorProblem": 47,
+                "Garbage, Death": 24,
+                "Crime, Death": 3,
+                "Garbage, Crime, MajorProblem": 5,
+                "Noise": 4,
+                "Crime, Death, MajorProblem": 4,
+                "Crime, FatalProblem": 2,
+                "Fire, FatalProblem": 4,
+                "Garbage, FatalProblem": 1,
+                "Garbage, Crime, Pollution": 2,
+                "Pollution, FatalProblem": 1,
+                "Garbage, Death, FatalProblem": 1,
+                "Crime, Pollution": 3,
+                "Crime, Pollution, MajorProblem": 1,
+                "Fire": 2,
+                "Noise, MajorProblem": 1,
+                "Death, Noise": 1,
+                "Garbage, MajorProblem": 7,
+                "Garbage, Death, MajorProblem": 1,
+                "LandValueLow": 1
+              }
+            },
+            "Office": {
+              "all": 416,
+              "completedActive": 410,
+              "abandoned": 5,
+              "levels": {
+                "Level1": 412,
+                "Level2": 4
+              },
+              "problems": {
+                "Crime, FatalProblem": 5,
+                "Crime": 3,
+                "Garbage": 1,
+                "Crime, MajorProblem": 1,
+                "Fire, FatalProblem": 1
+              }
+            }
+          }
+        }
+      },
+      "schedule": "mixed",
+      "hours": 8,
+      "block": "b",
+      "existingNight": 21,
+      "newNight": 496,
+      "days": {
+        "30": {
+          "frame": 548858,
+          "time": "0003-07-27T23:45:14",
+          "cash": 10391067,
+          "openingHumanJobs": 18224,
+          "humanLostRegistration": 596,
+          "humanReemployment": 120,
+          "humanFirstHired": 1827,
+          "humanDeparted": 3482
+        },
+        "60": {
+          "frame": 566413,
+          "time": "0003-08-26T23:46:59",
+          "cash": 17198140,
+          "openingHumanJobs": 17914,
+          "humanLostRegistration": 1220,
+          "humanReemployment": 221,
+          "humanFirstHired": 2260,
+          "humanDeparted": 3504
+        },
+        "90": {
+          "frame": 583968,
+          "time": "0003-09-25T23:48:45",
+          "cash": 22022926,
+          "openingHumanJobs": 17367,
+          "humanLostRegistration": 2107,
+          "humanReemployment": 432,
+          "humanFirstHired": 2672,
+          "humanDeparted": 3614
+        }
+      },
+      "completedDeliveries": 33,
+      "nightDeliveries": 0,
+      "stock": 3232,
+      "nightStock": 0,
+      "dayStock": 3232,
+      "humanJobs": 20080,
+      "humanResidents": 41284,
+      "newAndroidJobs": 807,
+      "newAndroidResidents": 812,
+      "newAndroidNightArrivals": 48,
+      "openingHumanJobs": 17367,
+      "cash": 22022926,
+      "closedArrivals": 17,
+      "closedPotentialStock": 1522
+    },
+    "b-day8": {
+      "pid": 45192,
+      "utc": "2026-11-30T14:26:55.5926733Z",
+      "openingHumans": 32826,
+      "openingAndroids": 1042,
+      "closingAndroids": 884,
+      "openingSites": {
+        "industrial": {
+          "sites": 1342,
+          "capacity": 9465,
+          "registeredWorkers": 9172,
+          "vacancies": 293,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2307,
+          "capacity": 8018,
+          "registeredWorkers": 7446,
+          "vacancies": 572,
+          "workerWarnings": 1,
+          "educatedWorkerWarnings": 0
+        },
+        "office": {
+          "sites": 368,
+          "capacity": 981,
+          "registeredWorkers": 734,
+          "vacancies": 247,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        }
+      },
+      "closingSites": {
+        "industrial": {
+          "sites": 1509,
+          "capacity": 11007,
+          "registeredWorkers": 10941,
+          "vacancies": 66,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2253,
+          "capacity": 7507,
+          "registeredWorkers": 7472,
+          "vacancies": 35,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "office": {
+          "sites": 401,
+          "capacity": 1065,
+          "registeredWorkers": 1046,
+          "vacancies": 19,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        }
+      },
+      "buildingCensus": {
+        "opening": {
+          "frame": 531303,
+          "map": "Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38-CoCreation",
+          "total": 10826,
+          "services": {
+            "Industrial": {
+              "all": 1372,
+              "completedActive": 1342,
+              "abandoned": 1,
+              "levels": {
+                "Level1": 1372
+              },
+              "problems": {
+                "Crime": 11,
+                "Garbage": 48,
+                "NoPlaceforGoods, FatalProblem": 1,
+                "Crime, MajorProblem": 3,
+                "Garbage, Crime": 2,
+                "Fire, FatalProblem": 1,
+                "Fire": 1
+              }
+            },
+            "Commercial": {
+              "all": 2400,
+              "completedActive": 2307,
+              "abandoned": 3,
+              "levels": {
+                "Level1": 2376,
+                "Level2": 24
+              },
+              "problems": {
+                "Crime": 21,
+                "NoCustomers, FatalProblem": 3,
+                "Crime, MajorProblem": 8,
+                "Fire, FatalProblem": 1,
+                "NoWorkers": 1,
+                "NoCustomers, MajorProblem": 1,
+                "Death": 1,
+                "NoCustomers": 1
+              }
+            },
+            "Residential": {
+              "all": 6677,
+              "completedActive": 6489,
+              "abandoned": 0,
+              "levels": {
+                "Level1": 6455,
+                "Level2": 212,
+                "Level3": 10
+              },
+              "problems": {
+                "Pollution": 36,
+                "Crime": 45,
+                "Garbage": 16,
+                "Crime, MajorProblem": 8,
+                "Noise": 4,
+                "Death": 2,
+                "Noise, MajorProblem": 1,
+                "Garbage, Crime": 1,
+                "Fire, MajorProblem": 1,
+                "Pollution, MajorProblem": 1
+              }
+            },
+            "Office": {
+              "all": 377,
+              "completedActive": 368,
+              "abandoned": 0,
+              "levels": {
+                "Level1": 374,
+                "Level2": 3
+              },
+              "problems": {
+                "Crime": 1
+              }
+            }
+          }
+        },
+        "closing": {
+          "frame": 583971,
+          "map": "Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38-CoCreation",
+          "total": 11154,
+          "services": {
+            "Industrial": {
+              "all": 1559,
+              "completedActive": 1509,
+              "abandoned": 36,
+              "levels": {
+                "Level1": 1559
+              },
+              "problems": {
+                "Garbage": 204,
+                "Crime": 68,
+                "Crime, FatalProblem": 28,
+                "Garbage, MajorProblem": 15,
+                "Crime, MajorProblem": 29,
+                "Garbage, Crime": 76,
+                "NoPlaceforGoods, FatalProblem": 1,
+                "Garbage, FatalProblem": 6,
+                "Fire": 1,
+                "Fire, FatalProblem": 7,
+                "Garbage, Crime, MajorProblem": 1,
+                "Garbage, Crime, FatalProblem": 1,
+                "Death": 1
+              }
+            },
+            "Commercial": {
+              "all": 2359,
+              "completedActive": 2253,
+              "abandoned": 47,
+              "levels": {
+                "Level1": 2329,
+                "Level2": 30
+              },
+              "problems": {
+                "Death, MajorProblem": 9,
+                "Crime, MajorProblem": 17,
+                "Crime": 57,
+                "NoCustomers": 54,
+                "NoCustomers, FatalProblem": 13,
+                "Death": 12,
+                "NoCustomers, MajorProblem": 22,
+                "Crime, FatalProblem": 34,
+                "Fire, FatalProblem": 1,
+                "Crime, Death": 1,
+                "Crime, Death, NoCustomers": 1,
+                "Crime, NoCustomers, MajorProblem": 1,
+                "Fire": 2,
+                "Death, NoCustomers, MajorProblem": 1
+              }
+            },
+            "Residential": {
+              "all": 6829,
+              "completedActive": 6790,
+              "abandoned": 23,
+              "levels": {
+                "Level2": 285,
+                "Level1": 6531,
+                "Level3": 13
+              },
+              "problems": {
+                "Crime": 441,
+                "Garbage, Death": 10,
+                "Noise": 6,
+                "Crime, MajorProblem": 109,
+                "Pollution": 57,
+                "Death": 64,
+                "Crime, Pollution, Death": 3,
+                "Garbage": 268,
+                "Crime, Death": 8,
+                "Garbage, Crime": 124,
+                "Death, MajorProblem": 44,
+                "Fire": 3,
+                "Death, FatalProblem": 21,
+                "Pollution, MajorProblem": 18,
+                "Crime, Pollution": 4,
+                "Crime, Death, MajorProblem": 7,
+                "Garbage, Crime, Death": 17,
+                "Garbage, Crime, Pollution": 1,
+                "Garbage, MajorProblem": 5,
+                "Pollution, FatalProblem": 1,
+                "Pollution, Death": 4,
+                "Garbage, Crime, MajorProblem": 2,
+                "Crime, FatalProblem": 1,
+                "Fire, FatalProblem": 3,
+                "Garbage, Pollution": 1,
+                "Garbage, Crime, Death, MajorProblem": 1,
+                "Noise, MajorProblem": 1,
+                "Fire, MajorProblem": 1,
+                "Crime, Noise": 1
+              }
+            },
+            "Office": {
+              "all": 407,
+              "completedActive": 401,
+              "abandoned": 3,
+              "levels": {
+                "Level1": 403,
+                "Level2": 4
+              },
+              "problems": {
+                "Crime, MajorProblem": 4,
+                "Crime, FatalProblem": 3,
+                "Garbage": 1,
+                "Fire, FatalProblem": 1,
+                "Crime": 1,
+                "Death": 1
+              }
+            }
+          }
+        }
+      },
+      "schedule": "day",
+      "hours": 8,
+      "block": "b",
+      "existingNight": 0,
+      "newNight": 0,
+      "days": {
+        "30": {
+          "frame": 548858,
+          "time": "0003-07-27T23:45:14",
+          "cash": 10422303,
+          "openingHumanJobs": 18228,
+          "humanLostRegistration": 603,
+          "humanReemployment": 116,
+          "humanFirstHired": 1860,
+          "humanDeparted": 3474
+        },
+        "60": {
+          "frame": 566413,
+          "time": "0003-08-26T23:46:59",
+          "cash": 17263086,
+          "openingHumanJobs": 17840,
+          "humanLostRegistration": 1326,
+          "humanReemployment": 227,
+          "humanFirstHired": 2265,
+          "humanDeparted": 3507
+        },
+        "90": {
+          "frame": 583968,
+          "time": "0003-09-25T23:48:45",
+          "cash": 22165201,
+          "openingHumanJobs": 17386,
+          "humanLostRegistration": 2209,
+          "humanReemployment": 493,
+          "humanFirstHired": 2660,
+          "humanDeparted": 3586
+        }
+      },
+      "completedDeliveries": 41,
+      "nightDeliveries": 0,
+      "stock": 4100,
+      "nightStock": 0,
+      "dayStock": 4100,
+      "humanJobs": 20297,
+      "humanResidents": 41490,
+      "newAndroidJobs": 837,
+      "newAndroidResidents": 842,
+      "newAndroidNightArrivals": 0,
+      "openingHumanJobs": 17386,
+      "cash": 22165201,
+      "closedArrivals": 11,
+      "closedPotentialStock": 1100
+    }
+  },
+  "comparisons": {
+    "stock": [
+      [
+        -1628,
+        -868
+      ],
+      1159,
+      "方向を判定できず"
+    ],
+    "humanJobs": [
+      [
+        -171,
+        -217
+      ],
+      222,
+      "方向を判定できず"
+    ],
+    "openingHumanJobs": [
+      [
+        -137,
+        -19
+      ],
+      174,
+      "方向を判定できず"
+    ],
+    "cash": [
+      [
+        -103129,
+        -142275
+      ],
+      99361,
+      "減少"
+    ]
+  }
+}

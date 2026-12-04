@@ -1,0 +1,14 @@
+{
+  "radius": 330,
+  "x": 923.613,
+  "z": -2682.576,
+  "factory": 6057,
+  "homes": 58,
+  "nearbyStoresAtLeast": 37,
+  "nearbyFactoriesAtLeast": 12,
+  "totalActive": {
+    "industrial": 1198,
+    "commercial": 2051,
+    "residential": 5701
+  }
+}

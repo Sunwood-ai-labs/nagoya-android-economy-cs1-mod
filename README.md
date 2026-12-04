@@ -47,6 +47,10 @@ The longer Japanese experiment notes remain available as source evidence:
 - [Nagoya Station aerial comparison](docs/nagoya-station-aerial-comparison.md)
 - [Nagoya Station block-by-block record](docs/nagoya-station-block-by-block.md)
 
+## 🔬 Comparison experiment bundle
+
+[experiment/](experiment/README.ja.md) (Japanese) holds the code, conditions, reports, run logs and an AI-agent skill for the 90-day android experiments. The starting save and map data are not included.
+
 ## 🧪 What this repository demonstrates
 
 The current codebase contains three related but distinct paths:

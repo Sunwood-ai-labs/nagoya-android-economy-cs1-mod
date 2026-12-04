@@ -1,0 +1,507 @@
+{
+  "case": "a-10",
+  "sourceSha256": "8c8db2e044bf321e70911f0c463f5dd00e99d66fa0a58eccef0c86a5ff79f9ee",
+  "protocolSha256": "6b0e26c1cd658a15f7d022879c7086e0a3b69ffa9885bf203a57c87b18fab130",
+  "dose": 10,
+  "block": "a",
+  "addedAndroidIds": [
+    474914,
+    474918,
+    528846,
+    528848,
+    536806,
+    536808,
+    723736,
+    723738,
+    913092,
+    913096
+  ],
+  "birthEducation": {
+    "ThreeSchools": 10
+  },
+  "birthShifts": {
+    "day": 5,
+    "night": 5
+  },
+  "birthShiftIds": {
+    "474914": "night",
+    "474918": "day",
+    "528846": "night",
+    "528848": "day",
+    "536806": "day",
+    "536808": "night",
+    "723736": "day",
+    "723738": "night",
+    "913092": "night",
+    "913096": "day"
+  },
+  "before": {
+    "gameTime": "0003-06-27T23:43:28",
+    "telemetryTime": "0003-06-27T23:43:28",
+    "humans": 32826,
+    "humanJobs": 18286,
+    "androids": 42,
+    "androidJobs": 34,
+    "mixedHomes": 37,
+    "mixedWorkplaces": 34,
+    "transit": 14,
+    "charging": 0,
+    "events": {
+      "commutesStarted": 0,
+      "nativeWorkArrivals": 0,
+      "nativeCommutePathFailures": 0,
+      "chargeStarts": 0,
+      "returnsStarted": 0,
+      "shopReturnsArrived": 0
+    },
+    "deliveries": {
+      "started": 0,
+      "delivered": 0,
+      "stockAdded": 0,
+      "failedLegs": 0,
+      "active": 0,
+      "stockedFactories": 1278,
+      "shopsWithSpace": 1912,
+      "observedGoodsOffers": 0
+    }
+  },
+  "opening": {
+    "gameTime": "0003-06-27T23:43:28",
+    "telemetryTime": "0003-06-27T23:43:28",
+    "humans": 32826,
+    "humanJobs": 18286,
+    "androids": 52,
+    "androidJobs": 34,
+    "mixedHomes": 47,
+    "mixedWorkplaces": 34,
+    "transit": 14,
+    "charging": 10,
+    "events": {
+      "commutesStarted": 0,
+      "nativeWorkArrivals": 0,
+      "nativeCommutePathFailures": 0,
+      "chargeStarts": 10,
+      "returnsStarted": 0,
+      "shopReturnsArrived": 0
+    },
+    "deliveries": {
+      "started": 0,
+      "delivered": 0,
+      "stockAdded": 0,
+      "failedLegs": 0,
+      "active": 0,
+      "stockedFactories": 1278,
+      "shopsWithSpace": 1912,
+      "observedGoodsOffers": 0
+    }
+  },
+  "closing": {
+    "gameTime": "0003-09-25T23:37:59",
+    "telemetryTime": "0003-09-25T23:37:59",
+    "humans": 41853,
+    "humanJobs": 20142,
+    "androids": 43,
+    "androidJobs": 42,
+    "mixedHomes": 41,
+    "mixedWorkplaces": 41,
+    "transit": 9,
+    "charging": 0,
+    "events": {
+      "commutesStarted": 658,
+      "nativeWorkArrivals": 32,
+      "nativeCommutePathFailures": 0,
+      "chargeStarts": 21,
+      "returnsStarted": 37,
+      "shopReturnsArrived": 10
+    },
+    "deliveries": {
+      "started": 5,
+      "delivered": 5,
+      "stockAdded": 500,
+      "failedLegs": 0,
+      "active": 0,
+      "stockedFactories": 1468,
+      "shopsWithSpace": 1842,
+      "observedGoodsOffers": 95208
+    }
+  },
+  "gameDays": 90.00366898148148,
+  "telemetryFrameAfterNativeClosing": 3,
+  "addedRemaining": 2,
+  "addedRegistered": 2,
+  "addedNightArrivalResidents": 0,
+  "addedNightArrivalsOfRemaining": 0,
+  "stockTransfers": {
+    "allHoursCompleted": 5,
+    "allHoursStockAdded": 500,
+    "nightCompleted": 0,
+    "nightStockAdded": 0,
+    "completeTimeBreakdown": true,
+    "observations": [
+      {
+        "android": 702752,
+        "from": 17805,
+        "to": 38191,
+        "ward": "native-map",
+        "sourceWard": "native-map",
+        "stockAdded": 100,
+        "factoryBefore": 6360,
+        "factoryAccessStreet": 15907,
+        "shopAccessStreet": 14221,
+        "factoryAfter": 6260,
+        "shopBefore": 13640,
+        "nativeRequest": {
+          "frame": 549318,
+          "priority": 0,
+          "amount": 1
+        },
+        "shopAfter": 13740,
+        "localHire": true,
+        "firstDeliveryAfterAdmission": false,
+        "firstDeliveryFromExistingWorker": false,
+        "onsitePriority": false,
+        "departureFrame": 549429,
+        "restoredAfterLoad": false,
+        "arrivalEvidence": "native arrival callback",
+        "gameTime": "0003-07-31T14:18:01"
+      },
+      {
+        "android": 702752,
+        "from": 17805,
+        "to": 38191,
+        "ward": "native-map",
+        "sourceWard": "native-map",
+        "stockAdded": 100,
+        "factoryBefore": 6916,
+        "factoryAccessStreet": 15907,
+        "shopAccessStreet": 14221,
+        "factoryAfter": 6816,
+        "shopBefore": 13394,
+        "nativeRequest": {
+          "frame": 556230,
+          "priority": 1,
+          "amount": 1
+        },
+        "shopAfter": 13494,
+        "localHire": true,
+        "firstDeliveryAfterAdmission": false,
+        "firstDeliveryFromExistingWorker": false,
+        "onsitePriority": false,
+        "departureFrame": 556454,
+        "restoredAfterLoad": false,
+        "arrivalEvidence": "native arrival callback",
+        "gameTime": "0003-08-12T12:47:53"
+      },
+      {
+        "android": 702752,
+        "from": 17805,
+        "to": 38191,
+        "ward": "native-map",
+        "sourceWard": "native-map",
+        "stockAdded": 100,
+        "factoryBefore": 2174,
+        "factoryAccessStreet": 15907,
+        "shopAccessStreet": 14221,
+        "factoryAfter": 2074,
+        "shopBefore": 12821,
+        "nativeRequest": null,
+        "shopAfter": 12921,
+        "localHire": true,
+        "firstDeliveryAfterAdmission": false,
+        "firstDeliveryFromExistingWorker": false,
+        "onsitePriority": false,
+        "departureFrame": 570564,
+        "restoredAfterLoad": false,
+        "arrivalEvidence": "native arrival callback",
+        "gameTime": "0003-09-05T13:57:49"
+      },
+      {
+        "android": 702752,
+        "from": 17805,
+        "to": 36297,
+        "ward": "native-map",
+        "sourceWard": "native-map",
+        "stockAdded": 100,
+        "factoryBefore": 2622,
+        "factoryAccessStreet": 15907,
+        "shopAccessStreet": 14221,
+        "factoryAfter": 2522,
+        "shopBefore": 13834,
+        "nativeRequest": {
+          "frame": 576189,
+          "priority": 0,
+          "amount": 1
+        },
+        "shopAfter": 13934,
+        "localHire": true,
+        "firstDeliveryAfterAdmission": false,
+        "firstDeliveryFromExistingWorker": false,
+        "onsitePriority": false,
+        "departureFrame": 576355,
+        "restoredAfterLoad": false,
+        "arrivalEvidence": "native arrival callback",
+        "gameTime": "0003-09-15T14:45:41"
+      },
+      {
+        "android": 763228,
+        "from": 10921,
+        "to": 14851,
+        "ward": "native-map",
+        "sourceWard": "native-map",
+        "stockAdded": 100,
+        "factoryBefore": 5084,
+        "factoryAccessStreet": 28828,
+        "shopAccessStreet": 28828,
+        "factoryAfter": 4984,
+        "shopBefore": 14354,
+        "nativeRequest": null,
+        "shopAfter": 14454,
+        "localHire": false,
+        "firstDeliveryAfterAdmission": false,
+        "firstDeliveryFromExistingWorker": false,
+        "onsitePriority": false,
+        "departureFrame": 575903,
+        "restoredAfterLoad": false,
+        "arrivalEvidence": "native arrival callback",
+        "gameTime": "0003-09-15T18:31:17"
+      }
+    ]
+  },
+  "nightHiring": {
+    "nightVacancyPolicy": false,
+    "nightHireCandidates": 0,
+    "rejectedNightHires": 0
+  },
+  "trial": {
+    "ok": true,
+    "map": "Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38-CoCreation",
+    "funded": true,
+    "running": false,
+    "completed": true,
+    "startFrame": 531303,
+    "endFrame": 583968,
+    "frame": 583971,
+    "durationFrames": 52665,
+    "paused": true,
+    "fullDemand": false,
+    "constructionProbe": 0,
+    "cashBeforeGrantRaw": -148200168,
+    "currentCashRaw": 171512239,
+    "opening": {
+      "frame": 531303,
+      "frameTime": "0003-06-27T23:43:28",
+      "buildIndex": 91148,
+      "segments": 27345,
+      "cashRaw": 150000000,
+      "taxAndTransitIncomeRaw": 6175510,
+      "operatingExpensesRaw": 3488616,
+      "loanExpensesRaw": 0,
+      "policyExpensesRaw": 0,
+      "cityWork": {
+        "industrial": {
+          "sites": 1342,
+          "capacity": 9465,
+          "registeredWorkers": 9172,
+          "vacancies": 293,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2307,
+          "capacity": 8018,
+          "registeredWorkers": 7446,
+          "vacancies": 572,
+          "workerWarnings": 1,
+          "educatedWorkerWarnings": 0
+        },
+        "office": {
+          "sites": 368,
+          "capacity": 981,
+          "registeredWorkers": 734,
+          "vacancies": 247,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        }
+      },
+      "people": {
+        "openingHumans": 32826,
+        "openingEmployed": 18286,
+        "employedAmongOpeningHumans": 18286,
+        "openingJobAtCheckpoint": 18286,
+        "leftResidentCohortWithoutObservedDeath": 0,
+        "observedDeaths": 0,
+        "releasedIds": 0,
+        "peopleObservedLosingJob": 0,
+        "peopleReemployedAfterObservedLoss": 0,
+        "peopleFirstHiredFromOpeningWithoutWork": 0,
+        "hireEvents": 0,
+        "lossEvents": 0,
+        "directWorkplaceChanges": 0,
+        "reemploymentGapFrames": 0,
+        "framesPerGameDay": 585
+      }
+    },
+    "day30": {
+      "frame": 548858,
+      "frameTime": "0003-07-27T23:45:14",
+      "buildIndex": 91506,
+      "segments": 27345,
+      "cashRaw": 160148244,
+      "taxAndTransitIncomeRaw": 5522130,
+      "operatingExpensesRaw": 3488616,
+      "loanExpensesRaw": 0,
+      "policyExpensesRaw": 0,
+      "cityWork": {
+        "industrial": {
+          "sites": 1423,
+          "capacity": 10052,
+          "registeredWorkers": 9971,
+          "vacancies": 81,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2340,
+          "capacity": 8129,
+          "registeredWorkers": 7771,
+          "vacancies": 358,
+          "workerWarnings": 1,
+          "educatedWorkerWarnings": 0
+        },
+        "office": {
+          "sites": 393,
+          "capacity": 1042,
+          "registeredWorkers": 807,
+          "vacancies": 235,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        }
+      },
+      "people": {
+        "openingHumans": 32826,
+        "openingEmployed": 18286,
+        "employedAmongOpeningHumans": 18210,
+        "openingJobAtCheckpoint": 16646,
+        "leftResidentCohortWithoutObservedDeath": 3488,
+        "observedDeaths": 213,
+        "releasedIds": 3454,
+        "peopleObservedLosingJob": 629,
+        "peopleReemployedAfterObservedLoss": 124,
+        "peopleFirstHiredFromOpeningWithoutWork": 1879,
+        "hireEvents": 2005,
+        "lossEvents": 642,
+        "directWorkplaceChanges": 89,
+        "reemploymentGapFrames": 481455,
+        "framesPerGameDay": 585
+      }
+    },
+    "day60": {
+      "frame": 566413,
+      "frameTime": "0003-08-26T23:46:59",
+      "buildIndex": 91667,
+      "segments": 27345,
+      "cashRaw": 166806632,
+      "taxAndTransitIncomeRaw": 4809158,
+      "operatingExpensesRaw": 3488616,
+      "loanExpensesRaw": 0,
+      "policyExpensesRaw": 0,
+      "cityWork": {
+        "industrial": {
+          "sites": 1469,
+          "capacity": 10394,
+          "registeredWorkers": 10341,
+          "vacancies": 53,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2309,
+          "capacity": 7908,
+          "registeredWorkers": 7601,
+          "vacancies": 307,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "office": {
+          "sites": 405,
+          "capacity": 1083,
+          "registeredWorkers": 855,
+          "vacancies": 228,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        }
+      },
+      "people": {
+        "openingHumans": 32826,
+        "openingEmployed": 18286,
+        "employedAmongOpeningHumans": 17885,
+        "openingJobAtCheckpoint": 15889,
+        "leftResidentCohortWithoutObservedDeath": 3519,
+        "observedDeaths": 464,
+        "releasedIds": 3630,
+        "peopleObservedLosingJob": 1273,
+        "peopleReemployedAfterObservedLoss": 221,
+        "peopleFirstHiredFromOpeningWithoutWork": 2271,
+        "hireEvents": 2499,
+        "lossEvents": 1297,
+        "directWorkplaceChanges": 157,
+        "reemploymentGapFrames": 1586520,
+        "framesPerGameDay": 585
+      }
+    },
+    "closing": {
+      "frame": 583968,
+      "frameTime": "0003-09-25T23:48:45",
+      "buildIndex": 91822,
+      "segments": 27345,
+      "cashRaw": 171510175,
+      "taxAndTransitIncomeRaw": 4483672,
+      "operatingExpensesRaw": 3488616,
+      "loanExpensesRaw": 0,
+      "policyExpensesRaw": 0,
+      "cityWork": {
+        "industrial": {
+          "sites": 1488,
+          "capacity": 10536,
+          "registeredWorkers": 10484,
+          "vacancies": 52,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2246,
+          "capacity": 7446,
+          "registeredWorkers": 7212,
+          "vacancies": 234,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        },
+        "office": {
+          "sites": 422,
+          "capacity": 1120,
+          "registeredWorkers": 923,
+          "vacancies": 197,
+          "workerWarnings": 0,
+          "educatedWorkerWarnings": 0
+        }
+      },
+      "people": {
+        "openingHumans": 32826,
+        "openingEmployed": 18286,
+        "employedAmongOpeningHumans": 17268,
+        "openingJobAtCheckpoint": 14800,
+        "leftResidentCohortWithoutObservedDeath": 3615,
+        "observedDeaths": 796,
+        "releasedIds": 3923,
+        "peopleObservedLosingJob": 2205,
+        "peopleReemployedAfterObservedLoss": 434,
+        "peopleFirstHiredFromOpeningWithoutWork": 2636,
+        "hireEvents": 3078,
+        "lossEvents": 2247,
+        "directWorkplaceChanges": 245,
+        "reemploymentGapFrames": 4362930,
+        "framesPerGameDay": 585
+      }
+    }
+  }
+}

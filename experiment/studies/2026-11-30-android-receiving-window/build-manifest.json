@@ -1,0 +1,10 @@
+{
+  "priorAndroid": "F33548171116F044E5C028DB857E669EAE7BC82D32710D82ACE798C1A8B247A7",
+  "bridge": "5141DFC1BA422566ECB5605A42CCAC8D2C8905B03E4C9865AF3E2F64E77764B5",
+  "flagsByHours": {
+    "8": "-nagoya-android-eight-hour-shifts",
+    "10": "-nagoya-android-ten-hour-shifts"
+  },
+  "receivingFlag": "-nagoya-android-retail-intake-hours",
+  "android": "46561F4810B752D30B44A61B69811233A1C4870E780F364CB73814740331DE6A"
+}

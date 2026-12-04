@@ -1,0 +1,6 @@
+ts	phase	decision	why	evidence	result
+2026-11-30T14:08:01.5872044Z	design	Use a fixed retail receiving window for Android arrivals	A documented loading bay provides a plausible test condition	PROTOCOL.md	Locked
+2026-11-30T14:10:39.8733375Z	launch	Verified the native map and the active 06–22 receiving window	Opening log confirms the intervention before the clock starts	a-day8.jsonl	Running
+2026-11-30T14:11:34.2295099Z	verification	Observed one rejected nighttime arrival and one accepted daytime arrival	Prove the rule changes live transfers	a-day8.jsonl and runtime mod state	Gate observed
+2026-11-30T14:16:32.9350243Z	growth	Record the native building census at the paused opening and closing frames in both B trials	Separate actual building counts from construction IDs and preserve live trial conditions	run-case.py	Added read-only collection
+2026-11-30T14:33:22.3608700Z	close	Four 90-day runs and both B building censuses verified	Compare shift policy with store operating hours and observe native city growth	REPORT.md and RESULT.json	189 events audited and original MODs restored

@@ -1,0 +1,4674 @@
+{
+  "nativeWorkplacePointers": 666,
+  "verifiedWorkUnitMembership": 666,
+  "sectors": {
+    "Commercial": 280,
+    "Industrial": 357,
+    "Office": 20,
+    "Other or unavailable": 9
+  },
+  "workplaces": [
+    {
+      "android": 9586,
+      "work": 13667,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 9587,
+      "work": 29636,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 9589,
+      "work": 40026,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 9594,
+      "work": 20266,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 10571,
+      "work": 40026,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 10575,
+      "work": 47391,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 10576,
+      "work": 15474,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 10577,
+      "work": 28237,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 10578,
+      "work": 4901,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 10579,
+      "work": 13227,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 10581,
+      "work": 16059,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39652,
+      "work": 1331,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39654,
+      "work": 45827,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39656,
+      "work": 17109,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39658,
+      "work": 31367,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39660,
+      "work": 4556,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39662,
+      "work": 11750,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39664,
+      "work": 35632,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39666,
+      "work": 22366,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39668,
+      "work": 26480,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39672,
+      "work": 14423,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39674,
+      "work": 9038,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39676,
+      "work": 40026,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39678,
+      "work": 12415,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39680,
+      "work": 20468,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39682,
+      "work": 12823,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39684,
+      "work": 10100,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39686,
+      "work": 16765,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 39688,
+      "work": 38446,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65466,
+      "work": 13126,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65469,
+      "work": 11997,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65475,
+      "work": 29081,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65483,
+      "work": 30942,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65488,
+      "work": 14705,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65497,
+      "work": 15913,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65499,
+      "work": 25420,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65502,
+      "work": 31367,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65504,
+      "work": 10736,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65506,
+      "work": 32290,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65508,
+      "work": 19489,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65511,
+      "work": 9038,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65515,
+      "work": 13222,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65517,
+      "work": 32290,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 65519,
+      "work": 6136,
+      "mappedSector": "Commercial",
+      "level": "Level2",
+      "active": true
+    },
+    {
+      "android": 65522,
+      "work": 7853,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 70627,
+      "work": 16368,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 85012,
+      "work": 43072,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 85053,
+      "work": 10122,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 85066,
+      "work": 35538,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 99696,
+      "work": 16368,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 99699,
+      "work": 36493,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122414,
+      "work": 436,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122424,
+      "work": 22199,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122428,
+      "work": 37901,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122437,
+      "work": 1870,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122443,
+      "work": 45386,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 122446,
+      "work": 31329,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122450,
+      "work": 3698,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122456,
+      "work": 16368,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122458,
+      "work": 436,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122470,
+      "work": 1870,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122490,
+      "work": 18986,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122493,
+      "work": 40404,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122500,
+      "work": 7118,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122503,
+      "work": 44819,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122507,
+      "work": 9328,
+      "mappedSector": "Other or unavailable",
+      "level": null,
+      "active": null
+    },
+    {
+      "android": 122510,
+      "work": 1722,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122517,
+      "work": 41430,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122525,
+      "work": 5361,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 122534,
+      "work": 40026,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127461,
+      "work": 28116,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127463,
+      "work": 47704,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127473,
+      "work": 12657,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127479,
+      "work": 43000,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127488,
+      "work": 6264,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127491,
+      "work": 15876,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127499,
+      "work": 35263,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127503,
+      "work": 47787,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127509,
+      "work": 27903,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127514,
+      "work": 1884,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127523,
+      "work": 1870,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127535,
+      "work": 15064,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127540,
+      "work": 6264,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127547,
+      "work": 32290,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127550,
+      "work": 14261,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127553,
+      "work": 29636,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127555,
+      "work": 45386,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 127559,
+      "work": 1961,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127571,
+      "work": 755,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 127574,
+      "work": 41430,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 152146,
+      "work": 31914,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190382,
+      "work": 30548,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190390,
+      "work": 2345,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190393,
+      "work": 32272,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190406,
+      "work": 30183,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190418,
+      "work": 39015,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190423,
+      "work": 33350,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 190438,
+      "work": 9694,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190451,
+      "work": 44620,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190458,
+      "work": 44680,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190466,
+      "work": 23797,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190477,
+      "work": 15960,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190481,
+      "work": 40790,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190491,
+      "work": 572,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190495,
+      "work": 41418,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190505,
+      "work": 15973,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190510,
+      "work": 15058,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190514,
+      "work": 35645,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190519,
+      "work": 15058,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190536,
+      "work": 23797,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190539,
+      "work": 1940,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190540,
+      "work": 23088,
+      "mappedSector": "Other or unavailable",
+      "level": null,
+      "active": null
+    },
+    {
+      "android": 190544,
+      "work": 9594,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190550,
+      "work": 26698,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190554,
+      "work": 44838,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190564,
+      "work": 35890,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190573,
+      "work": 26754,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190578,
+      "work": 16722,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190582,
+      "work": 37158,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190586,
+      "work": 30784,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190591,
+      "work": 40790,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190595,
+      "work": 37141,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190600,
+      "work": 27751,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190618,
+      "work": 40748,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190630,
+      "work": 24360,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190635,
+      "work": 34521,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 190644,
+      "work": 16093,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200021,
+      "work": 5975,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200024,
+      "work": 26319,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200029,
+      "work": 32978,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200032,
+      "work": 47704,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200050,
+      "work": 37024,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200055,
+      "work": 27937,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200068,
+      "work": 17621,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200074,
+      "work": 3435,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200094,
+      "work": 5975,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200107,
+      "work": 17621,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200122,
+      "work": 21,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200126,
+      "work": 17614,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200136,
+      "work": 27901,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200182,
+      "work": 45129,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 200187,
+      "work": 16138,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 200196,
+      "work": 46038,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 264549,
+      "work": 41936,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 264566,
+      "work": 26276,
+      "mappedSector": "Commercial",
+      "level": "Level2",
+      "active": true
+    },
+    {
+      "android": 264583,
+      "work": 33341,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 264601,
+      "work": 21627,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 264606,
+      "work": 15331,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 264613,
+      "work": 16768,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 264650,
+      "work": 599,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 264654,
+      "work": 10199,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 264688,
+      "work": 6589,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 264707,
+      "work": 1496,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 264714,
+      "work": 26468,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 264738,
+      "work": 18837,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 264770,
+      "work": 43043,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 266115,
+      "work": 13656,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 266129,
+      "work": 32978,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 266151,
+      "work": 13090,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 266285,
+      "work": 10553,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 270481,
+      "work": 5693,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 270488,
+      "work": 29280,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 270521,
+      "work": 23431,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 270527,
+      "work": 36226,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 270541,
+      "work": 24217,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 270566,
+      "work": 16394,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 270571,
+      "work": 1106,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 270584,
+      "work": 5555,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 270630,
+      "work": 18024,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 270635,
+      "work": 12800,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 270657,
+      "work": 19110,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 272484,
+      "work": 34774,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 272550,
+      "work": 21515,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 272569,
+      "work": 25589,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 272595,
+      "work": 16768,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 272603,
+      "work": 43152,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 272707,
+      "work": 30800,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 281406,
+      "work": 13121,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 281446,
+      "work": 37026,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 281461,
+      "work": 45704,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 281466,
+      "work": 24217,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 281499,
+      "work": 41506,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 281538,
+      "work": 6210,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 281572,
+      "work": 40195,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 281586,
+      "work": 37196,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 281633,
+      "work": 11,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 323445,
+      "work": 24217,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 323745,
+      "work": 12814,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 334464,
+      "work": 21496,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 334480,
+      "work": 47263,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 334494,
+      "work": 30343,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 334582,
+      "work": 16347,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 334650,
+      "work": 1331,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 334665,
+      "work": 22546,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 334720,
+      "work": 16768,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 334730,
+      "work": 35103,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 336272,
+      "work": 4908,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 336326,
+      "work": 30267,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 336366,
+      "work": 366,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 336391,
+      "work": 16722,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 336406,
+      "work": 759,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 336413,
+      "work": 4953,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 336422,
+      "work": 24329,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 336538,
+      "work": 45776,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 336555,
+      "work": 27244,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 345338,
+      "work": 17029,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 363047,
+      "work": 40955,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 368811,
+      "work": 12351,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 368819,
+      "work": 3435,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 368835,
+      "work": 15058,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 368878,
+      "work": 41980,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 368910,
+      "work": 3054,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 368927,
+      "work": 3130,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 368970,
+      "work": 3383,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 368989,
+      "work": 16972,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 368996,
+      "work": 3383,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369039,
+      "work": 3435,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369047,
+      "work": 39004,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369056,
+      "work": 28781,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369090,
+      "work": 46851,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369107,
+      "work": 43699,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369127,
+      "work": 32910,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369146,
+      "work": 4953,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369154,
+      "work": 10727,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369600,
+      "work": 18983,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369610,
+      "work": 19110,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369633,
+      "work": 35213,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369648,
+      "work": 47965,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369666,
+      "work": 39487,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369683,
+      "work": 21157,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369709,
+      "work": 24532,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369745,
+      "work": 31042,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369754,
+      "work": 33592,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369770,
+      "work": 4145,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369778,
+      "work": 21249,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369805,
+      "work": 18782,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369842,
+      "work": 26294,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369858,
+      "work": 40477,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369868,
+      "work": 8008,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 369892,
+      "work": 27361,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369902,
+      "work": 22246,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 369910,
+      "work": 8008,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 386331,
+      "work": 20682,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 386394,
+      "work": 973,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 386414,
+      "work": 17109,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 386440,
+      "work": 6265,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 386459,
+      "work": 46146,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 386497,
+      "work": 22388,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 386525,
+      "work": 366,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 386554,
+      "work": 21032,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 386564,
+      "work": 16390,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 386573,
+      "work": 15001,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 386601,
+      "work": 24329,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 386628,
+      "work": 20682,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 386657,
+      "work": 3383,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 386692,
+      "work": 30267,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 466124,
+      "work": 974,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 466169,
+      "work": 41442,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 466179,
+      "work": 17613,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 466202,
+      "work": 789,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 466301,
+      "work": 5802,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 466446,
+      "work": 25032,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 466491,
+      "work": 13397,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 466513,
+      "work": 42656,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 466525,
+      "work": 4428,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474489,
+      "work": 13397,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474500,
+      "work": 25581,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474517,
+      "work": 25995,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474528,
+      "work": 43509,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474574,
+      "work": 13205,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474630,
+      "work": 26059,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474687,
+      "work": 48610,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474720,
+      "work": 43520,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474820,
+      "work": 43023,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474831,
+      "work": 35213,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474843,
+      "work": 38389,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474853,
+      "work": 36912,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474867,
+      "work": 24536,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474877,
+      "work": 13397,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474888,
+      "work": 28625,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474912,
+      "work": 7091,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474914,
+      "work": 29165,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 474918,
+      "work": 14190,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 487777,
+      "work": 1200,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 487832,
+      "work": 23031,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 487843,
+      "work": 42335,
+      "mappedSector": "Commercial",
+      "level": "Level2",
+      "active": true
+    },
+    {
+      "android": 487881,
+      "work": 35103,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 487891,
+      "work": 4428,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 487903,
+      "work": 8049,
+      "mappedSector": "Other or unavailable",
+      "level": null,
+      "active": null
+    },
+    {
+      "android": 487914,
+      "work": 23031,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 487986,
+      "work": 10144,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 488066,
+      "work": 41442,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 488102,
+      "work": 11506,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 506463,
+      "work": 1261,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 506492,
+      "work": 11501,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 506504,
+      "work": 39440,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 506590,
+      "work": 11506,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 506710,
+      "work": 25373,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 506749,
+      "work": 5802,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 506762,
+      "work": 42087,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 506797,
+      "work": 45386,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 506807,
+      "work": 42117,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 506819,
+      "work": 9368,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 506844,
+      "work": 2318,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 528374,
+      "work": 20859,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 528387,
+      "work": 5225,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 528395,
+      "work": 23394,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 528407,
+      "work": 16780,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 528444,
+      "work": 46158,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 528506,
+      "work": 7777,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 528517,
+      "work": 28439,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 528803,
+      "work": 28439,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 528842,
+      "work": 45317,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 528844,
+      "work": 14280,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 528846,
+      "work": 27817,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 536306,
+      "work": 48297,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 536339,
+      "work": 20859,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 536390,
+      "work": 37530,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 536402,
+      "work": 27817,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 536439,
+      "work": 20859,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 536603,
+      "work": 5225,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 536643,
+      "work": 18489,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 536722,
+      "work": 27382,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 536734,
+      "work": 27897,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 536787,
+      "work": 5802,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 536806,
+      "work": 39291,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 540451,
+      "work": 40894,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 540478,
+      "work": 28552,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 540528,
+      "work": 18132,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 540656,
+      "work": 2194,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 540671,
+      "work": 27897,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 540683,
+      "work": 44270,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 540695,
+      "work": 20859,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 540709,
+      "work": 18489,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 544644,
+      "work": 10700,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 546236,
+      "work": 20859,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 546263,
+      "work": 16492,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 546327,
+      "work": 41418,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 546383,
+      "work": 2194,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 546393,
+      "work": 27897,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 546461,
+      "work": 16209,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 546471,
+      "work": 14423,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 546526,
+      "work": 27817,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 546612,
+      "work": 45317,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 546623,
+      "work": 44270,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 546654,
+      "work": 5225,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 546665,
+      "work": 6265,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 571857,
+      "work": 48047,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 571910,
+      "work": 16913,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 571921,
+      "work": 11373,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 571933,
+      "work": 9922,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 571947,
+      "work": 26629,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 571961,
+      "work": 14220,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 571986,
+      "work": 3541,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572026,
+      "work": 30099,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572039,
+      "work": 40026,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572053,
+      "work": 5405,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572095,
+      "work": 41469,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572105,
+      "work": 37530,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572133,
+      "work": 39614,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572200,
+      "work": 24217,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572214,
+      "work": 15913,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572229,
+      "work": 27109,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572257,
+      "work": 44270,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572283,
+      "work": 5225,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572309,
+      "work": 20358,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572337,
+      "work": 16908,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572353,
+      "work": 46158,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572366,
+      "work": 25640,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572378,
+      "work": 36909,
+      "mappedSector": "Other or unavailable",
+      "level": null,
+      "active": null
+    },
+    {
+      "android": 572393,
+      "work": 27897,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 572407,
+      "work": 18489,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 599434,
+      "work": 436,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 599450,
+      "work": 46671,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 599462,
+      "work": 13787,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 599527,
+      "work": 11506,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 599597,
+      "work": 45776,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 599639,
+      "work": 27747,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 599685,
+      "work": 34376,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 599712,
+      "work": 32991,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 599885,
+      "work": 45225,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 600014,
+      "work": 11506,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 655575,
+      "work": 19933,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 655601,
+      "work": 16059,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 655663,
+      "work": 27817,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 655704,
+      "work": 27382,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 655752,
+      "work": 41362,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 655771,
+      "work": 41451,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 655802,
+      "work": 48054,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 655831,
+      "work": 14241,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 655866,
+      "work": 8875,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 655924,
+      "work": 12867,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 655956,
+      "work": 15908,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 655970,
+      "work": 39440,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 655985,
+      "work": 16784,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 656016,
+      "work": 32087,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 656065,
+      "work": 20806,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 656078,
+      "work": 43606,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 656094,
+      "work": 31433,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 656126,
+      "work": 36909,
+      "mappedSector": "Other or unavailable",
+      "level": null,
+      "active": null
+    },
+    {
+      "android": 656143,
+      "work": 12867,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 662147,
+      "work": 10880,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 662161,
+      "work": 10880,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 662190,
+      "work": 14228,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 662321,
+      "work": 18299,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702126,
+      "work": 16512,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702139,
+      "work": 45827,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702169,
+      "work": 26092,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702216,
+      "work": 16267,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702284,
+      "work": 24526,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702299,
+      "work": 10100,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702412,
+      "work": 15973,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702498,
+      "work": 12453,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702514,
+      "work": 13105,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702529,
+      "work": 2872,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702594,
+      "work": 45827,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702647,
+      "work": 2976,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702660,
+      "work": 42092,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702694,
+      "work": 4411,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702714,
+      "work": 42109,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702771,
+      "work": 45255,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 702790,
+      "work": 8142,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707294,
+      "work": 31843,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707306,
+      "work": 28320,
+      "mappedSector": "Other or unavailable",
+      "level": null,
+      "active": null
+    },
+    {
+      "android": 707319,
+      "work": 9722,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707354,
+      "work": 15774,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707389,
+      "work": 46696,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707422,
+      "work": 46841,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707504,
+      "work": 48754,
+      "mappedSector": "Other or unavailable",
+      "level": null,
+      "active": null
+    },
+    {
+      "android": 707539,
+      "work": 40790,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707570,
+      "work": 22214,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707637,
+      "work": 37058,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707655,
+      "work": 7619,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707721,
+      "work": 48056,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707737,
+      "work": 6265,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707806,
+      "work": 26480,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707825,
+      "work": 21852,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707839,
+      "work": 7420,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707858,
+      "work": 3362,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 707877,
+      "work": 31996,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717350,
+      "work": 48493,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717367,
+      "work": 35642,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717476,
+      "work": 43683,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717495,
+      "work": 18514,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717562,
+      "work": 11100,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717600,
+      "work": 15866,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717616,
+      "work": 41919,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717647,
+      "work": 43356,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717700,
+      "work": 45649,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717716,
+      "work": 31562,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717734,
+      "work": 26698,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717771,
+      "work": 45827,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717820,
+      "work": 15133,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717843,
+      "work": 4628,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717874,
+      "work": 10880,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717887,
+      "work": 29464,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717906,
+      "work": 28825,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717920,
+      "work": 49100,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717937,
+      "work": 12017,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 717958,
+      "work": 17764,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 723039,
+      "work": 27747,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 723151,
+      "work": 25420,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 723169,
+      "work": 31060,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 723185,
+      "work": 38070,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 723235,
+      "work": 644,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 723269,
+      "work": 39265,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 723370,
+      "work": 48832,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 723437,
+      "work": 2748,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 723489,
+      "work": 45982,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 723593,
+      "work": 44270,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 723734,
+      "work": 34572,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 751931,
+      "work": 30847,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 751996,
+      "work": 1479,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 752084,
+      "work": 30318,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 752121,
+      "work": 1200,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 752175,
+      "work": 12357,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 752332,
+      "work": 45649,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 752456,
+      "work": 38446,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 752473,
+      "work": 22366,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 752562,
+      "work": 46038,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 752582,
+      "work": 32378,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 752601,
+      "work": 15058,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762542,
+      "work": 17914,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762560,
+      "work": 1479,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762599,
+      "work": 13261,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762612,
+      "work": 21133,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762647,
+      "work": 46158,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762704,
+      "work": 9610,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762795,
+      "work": 42567,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762836,
+      "work": 9404,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762855,
+      "work": 41919,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762887,
+      "work": 35559,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762924,
+      "work": 21133,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762944,
+      "work": 41070,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762960,
+      "work": 37943,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762977,
+      "work": 40477,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 762998,
+      "work": 11567,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 763030,
+      "work": 3968,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 763045,
+      "work": 22366,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 769885,
+      "work": 24920,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 783439,
+      "work": 3952,
+      "mappedSector": "Other or unavailable",
+      "level": null,
+      "active": null
+    },
+    {
+      "android": 783503,
+      "work": 48297,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 783576,
+      "work": 1479,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 783787,
+      "work": 20893,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 783800,
+      "work": 42567,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 783876,
+      "work": 19378,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 783897,
+      "work": 41060,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 783926,
+      "work": 12685,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 783950,
+      "work": 186,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 784098,
+      "work": 13102,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 784140,
+      "work": 15058,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 791454,
+      "work": 26908,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 791632,
+      "work": 9032,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 791668,
+      "work": 42543,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 791689,
+      "work": 28747,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 791706,
+      "work": 7296,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 791741,
+      "work": 40748,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 791780,
+      "work": 32833,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 792115,
+      "work": 27913,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 792154,
+      "work": 27913,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 798957,
+      "work": 22362,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 799573,
+      "work": 28955,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 799687,
+      "work": 16138,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 861880,
+      "work": 19914,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 862010,
+      "work": 41537,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 862094,
+      "work": 840,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 862201,
+      "work": 759,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 862284,
+      "work": 8152,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 862304,
+      "work": 32700,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 862407,
+      "work": 7499,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 862468,
+      "work": 34522,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 862654,
+      "work": 3597,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 871661,
+      "work": 25805,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 871682,
+      "work": 39487,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 871732,
+      "work": 7499,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 871754,
+      "work": 47704,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 871797,
+      "work": 29584,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 871839,
+      "work": 10853,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 871857,
+      "work": 22246,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 871901,
+      "work": 6982,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 871917,
+      "work": 3698,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 871966,
+      "work": 15058,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 871985,
+      "work": 23409,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 872128,
+      "work": 39487,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 872253,
+      "work": 46146,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 872270,
+      "work": 1479,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 872289,
+      "work": 15624,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 872347,
+      "work": 39117,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 872369,
+      "work": 31675,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 872394,
+      "work": 39487,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 872434,
+      "work": 1479,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 886780,
+      "work": 32727,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912204,
+      "work": 4690,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912247,
+      "work": 41670,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912287,
+      "work": 4227,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912302,
+      "work": 9878,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912366,
+      "work": 13096,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912409,
+      "work": 31662,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912431,
+      "work": 1607,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912515,
+      "work": 46732,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912558,
+      "work": 1811,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912599,
+      "work": 5466,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912621,
+      "work": 23900,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912707,
+      "work": 7499,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912882,
+      "work": 29860,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912903,
+      "work": 6183,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 912992,
+      "work": 29270,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 913033,
+      "work": 17075,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 913058,
+      "work": 14297,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 913079,
+      "work": 48645,
+      "mappedSector": "Commercial",
+      "level": "Level2",
+      "active": true
+    },
+    {
+      "android": 913092,
+      "work": 47704,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 913096,
+      "work": 40928,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 920663,
+      "work": 35537,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 920764,
+      "work": 32144,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 920873,
+      "work": 40894,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 920959,
+      "work": 4645,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 921050,
+      "work": 40894,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 921074,
+      "work": 41492,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 921420,
+      "work": 34610,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 921467,
+      "work": 11149,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 945154,
+      "work": 18145,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 945189,
+      "work": 40894,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 945362,
+      "work": 35912,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 945590,
+      "work": 45776,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": false
+    },
+    {
+      "android": 945679,
+      "work": 11149,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 945855,
+      "work": 11149,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 945966,
+      "work": 20818,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 946011,
+      "work": 15913,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 970569,
+      "work": 45794,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 970586,
+      "work": 18740,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 970711,
+      "work": 46597,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 970851,
+      "work": 42867,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 970900,
+      "work": 44426,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 970918,
+      "work": 37767,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 971444,
+      "work": 830,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 971468,
+      "work": 36493,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 992607,
+      "work": 24092,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 995958,
+      "work": 24092,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 995983,
+      "work": 11189,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 996007,
+      "work": 25211,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 996101,
+      "work": 28955,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 996265,
+      "work": 19746,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 996386,
+      "work": 24092,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 996407,
+      "work": 19024,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 996523,
+      "work": 10578,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 996543,
+      "work": 44762,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 996574,
+      "work": 6264,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 996616,
+      "work": 16060,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 996755,
+      "work": 26854,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1006927,
+      "work": 17185,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007012,
+      "work": 4858,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007231,
+      "work": 44762,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007259,
+      "work": 4459,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007307,
+      "work": 19746,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007325,
+      "work": 11189,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007351,
+      "work": 16060,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007403,
+      "work": 22200,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007425,
+      "work": 14338,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007470,
+      "work": 19746,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007494,
+      "work": 37137,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007519,
+      "work": 24092,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007592,
+      "work": 2102,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007638,
+      "work": 40894,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007663,
+      "work": 21266,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007757,
+      "work": 33841,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1007856,
+      "work": 41257,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1028661,
+      "work": 41115,
+      "mappedSector": "Other or unavailable",
+      "level": null,
+      "active": null
+    },
+    {
+      "android": 1028684,
+      "work": 24092,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1028755,
+      "work": 21266,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1028782,
+      "work": 29086,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1028801,
+      "work": 19746,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1028849,
+      "work": 8142,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1028900,
+      "work": 44762,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1028921,
+      "work": 12610,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1029068,
+      "work": 19746,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1029099,
+      "work": 41052,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1029123,
+      "work": 4822,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1029168,
+      "work": 25308,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1029191,
+      "work": 18826,
+      "mappedSector": "Office",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1029286,
+      "work": 29270,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1029335,
+      "work": 29715,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1029363,
+      "work": 24092,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1029383,
+      "work": 11189,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1029412,
+      "work": 10578,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1029486,
+      "work": 41568,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1047639,
+      "work": 48270,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1047659,
+      "work": 42867,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1047672,
+      "work": 3465,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1047684,
+      "work": 16368,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1047701,
+      "work": 21988,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1047755,
+      "work": 37239,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1047780,
+      "work": 27937,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1047857,
+      "work": 23104,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1047959,
+      "work": 8020,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1047996,
+      "work": 19746,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1048096,
+      "work": 42397,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1048145,
+      "work": 24092,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1048301,
+      "work": 45827,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1048314,
+      "work": 1478,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1048320,
+      "work": 43044,
+      "mappedSector": "Commercial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1048346,
+      "work": 1687,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1048365,
+      "work": 36926,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1048440,
+      "work": 19746,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1048474,
+      "work": 43273,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1048546,
+      "work": 19746,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    },
+    {
+      "android": 1048560,
+      "work": 7600,
+      "mappedSector": "Industrial",
+      "level": "Level1",
+      "active": true
+    }
+  ]
+}

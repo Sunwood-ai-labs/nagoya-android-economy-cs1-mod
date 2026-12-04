@@ -1,0 +1,239 @@
+{
+  "requested": 10,
+  "admitted": 10,
+  "receipts": [
+    {
+      "ward": "中村区",
+      "request": {
+        "x": -923.562,
+        "z": 114.897,
+        "radius": 760,
+        "count": 1
+      },
+      "accepted": [
+        {
+          "citizen": 913096,
+          "home": 19,
+          "unit": 442406,
+          "humanHousemates": 4
+        }
+      ]
+    },
+    {
+      "ward": "緑区",
+      "request": {
+        "x": 7442.704,
+        "z": -8166.504,
+        "radius": 437,
+        "count": 1
+      },
+      "accepted": [
+        {
+          "citizen": 474918,
+          "home": 198,
+          "unit": 92805,
+          "humanHousemates": 2
+        }
+      ]
+    },
+    {
+      "ward": "守山区",
+      "request": {
+        "x": 7582.566,
+        "z": 3507.106,
+        "radius": 760,
+        "count": 1
+      },
+      "accepted": [
+        {
+          "citizen": 528848,
+          "home": 472,
+          "unit": 98420,
+          "humanHousemates": 1
+        }
+      ]
+    },
+    {
+      "ward": "港区",
+      "request": {
+        "x": -1841.903,
+        "z": -6590.392,
+        "radius": 760,
+        "count": 1
+      },
+      "accepted": [
+        {
+          "citizen": 536808,
+          "home": 822,
+          "unit": 269378,
+          "humanHousemates": 2
+        }
+      ]
+    },
+    {
+      "ward": "西区",
+      "request": {
+        "x": 1222.338,
+        "z": 5746.721,
+        "radius": 760,
+        "count": 1
+      },
+      "accepted": [
+        {
+          "citizen": 913092,
+          "home": 716,
+          "unit": 236469,
+          "humanHousemates": 2
+        }
+      ]
+    },
+    {
+      "ward": "昭和区",
+      "request": {
+        "x": 7324.852,
+        "z": -2817.729,
+        "radius": 760,
+        "count": 1
+      },
+      "accepted": [
+        {
+          "citizen": 723738,
+          "home": 383,
+          "unit": 484907,
+          "humanHousemates": 2
+        }
+      ]
+    },
+    {
+      "ward": "熱田区",
+      "request": {
+        "x": 2296.773,
+        "z": -4556.475,
+        "radius": 760,
+        "count": 1
+      },
+      "accepted": [
+        {
+          "citizen": 528846,
+          "home": 698,
+          "unit": 17281,
+          "humanHousemates": 3
+        }
+      ]
+    },
+    {
+      "ward": "東区",
+      "request": {
+        "x": 4211.55,
+        "z": 822.163,
+        "radius": 760,
+        "count": 1
+      },
+      "accepted": [
+        {
+          "citizen": 536806,
+          "home": 1145,
+          "unit": 94374,
+          "humanHousemates": 1
+        }
+      ]
+    },
+    {
+      "ward": "南区",
+      "request": {
+        "x": 2615.51,
+        "z": -7561.945,
+        "radius": 760,
+        "count": 1
+      },
+      "accepted": [
+        {
+          "citizen": 723736,
+          "home": 752,
+          "unit": 272985,
+          "humanHousemates": 2
+        }
+      ]
+    },
+    {
+      "ward": "北区",
+      "request": {
+        "x": 3065.475,
+        "z": 3793.034,
+        "radius": 760,
+        "count": 1
+      },
+      "accepted": [
+        {
+          "citizen": 474914,
+          "home": 248,
+          "unit": 210200,
+          "humanHousemates": 2
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "citizen": 913096,
+      "home": 19,
+      "unit": 442406,
+      "humanHousemates": 4
+    },
+    {
+      "citizen": 474918,
+      "home": 198,
+      "unit": 92805,
+      "humanHousemates": 2
+    },
+    {
+      "citizen": 528848,
+      "home": 472,
+      "unit": 98420,
+      "humanHousemates": 1
+    },
+    {
+      "citizen": 536808,
+      "home": 822,
+      "unit": 269378,
+      "humanHousemates": 2
+    },
+    {
+      "citizen": 913092,
+      "home": 716,
+      "unit": 236469,
+      "humanHousemates": 2
+    },
+    {
+      "citizen": 723738,
+      "home": 383,
+      "unit": 484907,
+      "humanHousemates": 2
+    },
+    {
+      "citizen": 528846,
+      "home": 698,
+      "unit": 17281,
+      "humanHousemates": 3
+    },
+    {
+      "citizen": 536806,
+      "home": 1145,
+      "unit": 94374,
+      "humanHousemates": 1
+    },
+    {
+      "citizen": 723736,
+      "home": 752,
+      "unit": 272985,
+      "humanHousemates": 2
+    },
+    {
+      "citizen": 474914,
+      "home": 248,
+      "unit": 210200,
+      "humanHousemates": 2
+    }
+  ],
+  "plan": "5de164de6a92aa746b9dfdadacbf6ef09d2c2b512f2a79dc744e5e816741f06a"
+}

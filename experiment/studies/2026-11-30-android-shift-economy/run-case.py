@@ -1,0 +1,202 @@
+import argparse
+from collections import Counter
+from datetime import datetime, timedelta
+import json
+from pathlib import Path
+import sys
+from time import monotonic, sleep
+from urllib.error import URLError
+
+ROOT = Path(__file__).resolve().parent
+DOSE = ROOT.parent / "2026-11-29-android-dose-response"
+ECONOMY = ROOT.parent / "2026-11-29-citywide-economy"
+sys.path.insert(0, str(ECONOMY))
+from economy import (COEXIST, OPENING_CASH, PREPARE, SPEED, START, STATUS, call,
+                     cohort, compact, digest, fresh_after, json_line, life_ready, read, save_json)
+
+from run import TELEMETRY
+
+FRAMES_PER_CHECKPOINT = 17555
+
+CASES = ("a-day", "a-mixed", "b-mixed", "b-day")
+
+
+def starting_state(launch, source, reference):
+    for delay in (45, 23, 24):
+        sleep(delay)
+        try:
+            status = call(STATUS)
+            if status["map"] == source["name"] and status["paused"]:
+                observed = life_ready(launch)
+                break
+        except (URLError, TimeoutError, OSError, RuntimeError, AssertionError):
+            continue
+    else:
+        raise RuntimeError("The sidecar and exact paused city were not ready by the third check")
+    assert status["frame"] == reference["trial"]["startFrame"] and not status["funded"]
+    assert not status["fullDemand"] and status["constructionProbe"] < 2147483647
+    assert status["durationFrames"] == 3 * FRAMES_PER_CHECKPOINT, status["durationFrames"]
+    assert observed["city"]["network"] == reference["before"]["city"]["network"]
+    assert cohort(observed) == set(reference["originalAndroids"])
+    for field in ("nativeHumanResidents", "humansWithWorkplace", "androidWorkMembers"):
+        assert observed["life"][field] == reference["before"]["life"][field], field
+    return status, observed
+
+
+def admit(target):
+    receipts = read(DOSE / f"dose-{target:04d}-admission.json")["receipts"]
+    people = []
+    for zone in receipts:
+        found = call("/commands/nagoya-coexist-admit", zone["request"])["admissions"]
+        address = lambda rows: [(row["home"], row["unit"]) for row in rows]
+        assert address(found) == address(zone["accepted"]), zone["ward"]
+        assert all(row["humanHousemates"] > 0 for row in found)
+        people.extend(found)
+    assert len(people) == len({row["citizen"] for row in people}) == target
+    return people
+
+
+def new_members(observed, ids):
+    return [r for r in observed["life"]["androids"] if r["citizenId"] in ids]
+
+
+def counts(rows, name):
+    return dict(sorted(Counter(r[name] for r in rows).items()))
+
+
+def track_transfers(snapshot, known, seen):
+    data = snapshot["nativeDeliveries"]
+    for movement in data["recent"]:
+        key = tuple(movement[field] for field in ("android", "from", "to", "departureFrame", "gameTime"))
+        if key not in known:
+            seen[key] = movement
+
+
+def verified_transfers(opening, closing, seen):
+    initial = opening["nativeDeliveries"]
+    final = closing["nativeDeliveries"]
+    moved = list(seen.values())
+    night = [m for m in moved if datetime.fromisoformat(m["gameTime"]).hour not in range(6, 22)]
+    moved_total = final["delivered"] - initial["delivered"]
+    stock_total = final["stockAdded"] - initial["stockAdded"]
+    complete = moved_total == len(moved) and stock_total == sum(m["stockAdded"] for m in moved)
+    return {"allHoursCompleted": moved_total, "allHoursStockAdded": stock_total,
+            "nightCompleted": len(night) if complete else None,
+            "nightStockAdded": sum(m["stockAdded"] for m in night) if complete else None,
+            "completeTimeBreakdown": complete, "observations": moved}
+
+
+def run(case):
+    target = 1000
+    mixed = case.endswith("-mixed")
+    launch = read(ROOT / f"launch-{case}.json")
+    reference = read(ECONOMY / "control.json")
+    source = read(COEXIST / "save.json")
+    lock = read(ROOT / "protocol-lock.json")
+    original = read(ROOT.parent / "2026-11-29-android-policy-economy" / "launch-higher.json")
+    assert all(launch[k] == original[k] for k in ("android", "bridge", "sha256"))
+    assert launch["flags"] == [flag for flag in original["flags"] if mixed or flag != "-nagoya-android-shift-night"]
+    assert lock["sha256"] == digest(ROOT / "PROTOCOL.md") == launch["protocolSha256"]
+    assert datetime.fromisoformat(lock["utc"]) < datetime.fromisoformat(launch["utc"])
+    for name in ("gamePath", "archived"):
+        assert digest(source[name]) == reference["sourceSha256"] == launch["sha256"]
+    pre, before = starting_state(launch, source, reference)
+
+    with (ROOT / f"{case}.jsonl").open("x", encoding="utf-8", buffering=1) as log:
+        json_line(log, {"pre": pre, "before": before, "launch": launch})
+        funds = call(PREPARE, {})
+        assert funds["frame"] == pre["frame"] and funds["paused"]
+        assert funds["currentCashRaw"] == OPENING_CASH
+        arrivals = admit(target) if target else []
+        ids = {row["citizen"] for row in arrivals}
+        run_id = before["life"]["runId"]
+        opening = fresh_after(run_id, before["city"]["gameTime"], 42 + len(ids))
+        assert not (ids & cohort(before)) and cohort(opening) == cohort(before) | ids
+        assert opening["life"]["nativeHumanResidents"] == before["life"]["nativeHumanResidents"]
+        born = new_members(opening, ids)
+        assert not opening["life"]["nightVacancyPolicy"]
+        education = counts(born, "education")
+        shifts = counts(born, "shift")
+        birth_shift_ids = {str(row["citizenId"]): row["shift"] for row in born}
+        assert len(born) == len(ids)
+        assert sum(p["workUnitConfirmed"] for p in born) == 0
+        assert education == ({"ThreeSchools": target} if target else {}), education
+        assert opening["life"]["educationPolicy"] == "high"
+        assert opening["life"]["shiftPolicy"] == ("night" if mixed else "normal")
+        assert shifts == ({"day": 504, "night": 496} if mixed else {"day": 1000})
+        for row in opening["life"]["androids"]:
+            expected_shift = "night" if mixed and (row["citizenId"] * 2654435761) & 0x80000000 else "day"
+            assert row["shift"] == expected_shift
+        json_line(log, {"opening": opening, "admissions": arrivals, "birthEducation": education, "birthShifts": shifts})
+        print("BIRTH", case, len(ids), education, shifts, flush=True)
+        existing_transfers = {}
+        track_transfers(opening["life"], set(), existing_transfers)
+        transfers = {}
+        status = call(START, {})
+        assert status["running"] and status["startFrame"] == pre["frame"]
+        assert status["opening"]["cashRaw"] == OPENING_CASH
+        deadline = monotonic() + 610
+        last_checkpoint = 0
+        try:
+            for poll in range(154):
+                if monotonic() >= deadline:
+                    break
+                sleep(4)
+                status = call(STATUS)
+                try:
+                    telemetry = read(TELEMETRY)
+                    if telemetry["runId"] == run_id:
+                        track_transfers(telemetry, existing_transfers, transfers)
+                except (OSError, json.JSONDecodeError):
+                    pass
+                frame = status["frame"] - status["startFrame"]
+                checkpoint = min(3, frame // FRAMES_PER_CHECKPOINT)
+                if checkpoint > last_checkpoint:
+                    json_line(log, {"reachedCheckpoint": checkpoint, "state": status})
+                    print("CHECKPOINT", case, checkpoint * 30, frame, status["currentCashRaw"], flush=True)
+                    last_checkpoint = checkpoint
+                elif poll % 7 == 0:
+                    print("TICK", case, frame, status["currentCashRaw"], flush=True)
+                if status["completed"]:
+                    break
+        finally:
+            if not status["completed"]:
+                call(SPEED, {"paused": True})
+        assert status["completed"] and status["paused"] and not status["fullDemand"], status["frame"]
+        assert status["endFrame"] - status["startFrame"] == 3 * FRAMES_PER_CHECKPOINT
+        assert status["closing"]["frame"] == status["endFrame"] and 0 <= status["frame"] - status["endFrame"] <= 8
+
+        town = call("/state/summary")
+        assert town["simulation"]["paused"]
+        closing = fresh_after(run_id, town["gameTime"])
+        track_transfers(closing["life"], existing_transfers, transfers)
+        json_line(log, {"closing": closing, "trial": status})
+
+    end = new_members(closing, ids)
+    data = {"case": case, "sourceSha256": source["sha256"], "protocolSha256": lock["sha256"],
+            "dose": target, "block": case.split("-")[0], "schedule": case.split("-")[1], "addedAndroidIds": sorted(ids), "birthEducation": education, "birthShifts": shifts,
+            "birthShiftIds": birth_shift_ids,
+            "before": compact(before), "opening": compact(opening), "closing": compact(closing),
+            "gameDays": (datetime.fromisoformat(status["closing"]["frameTime"]) - datetime.fromisoformat(status["opening"]["frameTime"])).total_seconds() / timedelta(days=1).total_seconds(),
+            "telemetryFrameAfterNativeClosing": status["frame"] - status["endFrame"],
+            "addedRemaining": len(end), "addedRegistered": sum(row["workUnitConfirmed"] for row in end),
+            "addedNightArrivalResidents": sum(row["nativeNightWorkArrivals"] > 0 for row in end),
+            "addedNightArrivalsOfRemaining": sum(row["nativeNightWorkArrivals"] for row in end),
+            "stockTransfers": verified_transfers(opening["life"], closing["life"], transfers),
+            "nightHiring": {k: closing["life"][k] for k in ("nightVacancyPolicy", "nightHireCandidates", "rejectedNightHires")},
+            "trial": status}
+    save_json(ROOT / f"{case}.json", data)
+    print("CLOSE", case, round(data["gameDays"], 3), data["closing"]["humanJobs"],
+          data["addedRegistered"], data["addedNightArrivalResidents"], status["closing"]["cashRaw"], flush=True)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("case", choices=CASES)
+    run(parser.parse_args().case)
+
+
+
+
+
+

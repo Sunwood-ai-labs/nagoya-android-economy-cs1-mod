@@ -1,0 +1,307 @@
+{
+  "rows": [
+    {
+      "requested": 0,
+      "admitted": 0,
+      "humanResidents": 37116,
+      "humanRegistered": 19687,
+      "androidRegistered": 38,
+      "totalRegistered": 19725,
+      "privateWorkers": 18651,
+      "privateCapacity": 19364,
+      "privateVacancies": 713,
+      "cashChangeRaw": 10176453,
+      "endingTaxAndTransitIncomeRaw": 5524047,
+      "endingOperatingExpensesRaw": 3488616,
+      "retained": 0,
+      "newWorkRegistered": 0,
+      "newWorkArrivals": 0,
+      "newWorkersWithPath": 0,
+      "wardAdmissions": {},
+      "sectors": {
+        "industrial": {
+          "sites": 1432,
+          "capacity": 10221,
+          "registeredWorkers": 10117,
+          "vacancies": 104,
+          "workerWarnings": 1
+        },
+        "commercial": {
+          "sites": 2338,
+          "capacity": 8123,
+          "registeredWorkers": 7755,
+          "vacancies": 368,
+          "workerWarnings": 0
+        },
+        "office": {
+          "sites": 386,
+          "capacity": 1020,
+          "registeredWorkers": 779,
+          "vacancies": 241,
+          "workerWarnings": 2
+        }
+      }
+    },
+    {
+      "requested": 0,
+      "admitted": 0,
+      "humanResidents": 37123,
+      "humanRegistered": 19623,
+      "androidRegistered": 38,
+      "totalRegistered": 19661,
+      "privateWorkers": 18602,
+      "privateCapacity": 19307,
+      "privateVacancies": 705,
+      "cashChangeRaw": 10112725,
+      "endingTaxAndTransitIncomeRaw": 5528316,
+      "endingOperatingExpensesRaw": 3488616,
+      "retained": 0,
+      "newWorkRegistered": 0,
+      "newWorkArrivals": 0,
+      "newWorkersWithPath": 0,
+      "wardAdmissions": {},
+      "sectors": {
+        "industrial": {
+          "sites": 1426,
+          "capacity": 10146,
+          "registeredWorkers": 10038,
+          "vacancies": 108,
+          "workerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2340,
+          "capacity": 8113,
+          "registeredWorkers": 7747,
+          "vacancies": 366,
+          "workerWarnings": 1
+        },
+        "office": {
+          "sites": 392,
+          "capacity": 1048,
+          "registeredWorkers": 817,
+          "vacancies": 231,
+          "workerWarnings": 0
+        }
+      }
+    },
+    {
+      "requested": 10,
+      "admitted": 10,
+      "humanResidents": 37010,
+      "humanRegistered": 19607,
+      "androidRegistered": 43,
+      "totalRegistered": 19650,
+      "privateWorkers": 18602,
+      "privateCapacity": 19287,
+      "privateVacancies": 685,
+      "cashChangeRaw": 10072288,
+      "endingTaxAndTransitIncomeRaw": 5507019,
+      "endingOperatingExpensesRaw": 3488616,
+      "retained": 10,
+      "newWorkRegistered": 6,
+      "newWorkArrivals": 2,
+      "newWorkersWithPath": 6,
+      "wardAdmissions": {
+        "中村区": 1,
+        "緑区": 1,
+        "守山区": 1,
+        "港区": 1,
+        "西区": 1,
+        "昭和区": 1,
+        "熱田区": 1,
+        "東区": 1,
+        "南区": 1,
+        "北区": 1
+      },
+      "sectors": {
+        "industrial": {
+          "sites": 1422,
+          "capacity": 10117,
+          "registeredWorkers": 10049,
+          "vacancies": 68,
+          "workerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2340,
+          "capacity": 8124,
+          "registeredWorkers": 7745,
+          "vacancies": 379,
+          "workerWarnings": 3
+        },
+        "office": {
+          "sites": 393,
+          "capacity": 1046,
+          "registeredWorkers": 808,
+          "vacancies": 238,
+          "workerWarnings": 0
+        }
+      }
+    },
+    {
+      "requested": 100,
+      "admitted": 100,
+      "humanResidents": 36951,
+      "humanRegistered": 19569,
+      "androidRegistered": 91,
+      "totalRegistered": 19660,
+      "privateWorkers": 18605,
+      "privateCapacity": 19282,
+      "privateVacancies": 677,
+      "cashChangeRaw": 10088337,
+      "endingTaxAndTransitIncomeRaw": 5506370,
+      "endingOperatingExpensesRaw": 3488616,
+      "retained": 100,
+      "newWorkRegistered": 52,
+      "newWorkArrivals": 3,
+      "newWorkersWithPath": 51,
+      "wardAdmissions": {
+        "中村区": 25,
+        "緑区": 25,
+        "守山区": 25,
+        "港区": 14,
+        "西区": 1,
+        "昭和区": 1,
+        "熱田区": 1,
+        "東区": 1,
+        "南区": 1,
+        "北区": 1,
+        "千種区": 1,
+        "中区": 1,
+        "中川区": 1,
+        "瑞穂区": 1,
+        "天白区": 1
+      },
+      "sectors": {
+        "industrial": {
+          "sites": 1428,
+          "capacity": 10144,
+          "registeredWorkers": 10054,
+          "vacancies": 90,
+          "workerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2339,
+          "capacity": 8103,
+          "registeredWorkers": 7739,
+          "vacancies": 364,
+          "workerWarnings": 0
+        },
+        "office": {
+          "sites": 390,
+          "capacity": 1035,
+          "registeredWorkers": 812,
+          "vacancies": 223,
+          "workerWarnings": 0
+        }
+      }
+    },
+    {
+      "requested": 1000,
+      "admitted": 1000,
+      "humanResidents": 36830,
+      "humanRegistered": 19201,
+      "androidRegistered": 519,
+      "totalRegistered": 19720,
+      "privateWorkers": 18685,
+      "privateCapacity": 19407,
+      "privateVacancies": 722,
+      "cashChangeRaw": 10354030,
+      "endingTaxAndTransitIncomeRaw": 5558763,
+      "endingOperatingExpensesRaw": 3488616,
+      "retained": 970,
+      "newWorkRegistered": 483,
+      "newWorkArrivals": 43,
+      "newWorkersWithPath": 395,
+      "wardAdmissions": {
+        "中村区": 73,
+        "緑区": 73,
+        "守山区": 73,
+        "港区": 73,
+        "西区": 73,
+        "昭和区": 73,
+        "熱田区": 64,
+        "東区": 73,
+        "南区": 73,
+        "北区": 73,
+        "千種区": 73,
+        "中区": 59,
+        "中川区": 49,
+        "瑞穂区": 49,
+        "天白区": 49
+      },
+      "sectors": {
+        "industrial": {
+          "sites": 1433,
+          "capacity": 10234,
+          "registeredWorkers": 10127,
+          "vacancies": 107,
+          "workerWarnings": 0
+        },
+        "commercial": {
+          "sites": 2341,
+          "capacity": 8150,
+          "registeredWorkers": 7774,
+          "vacancies": 376,
+          "workerWarnings": 0
+        },
+        "office": {
+          "sites": 386,
+          "capacity": 1023,
+          "registeredWorkers": 784,
+          "vacancies": 239,
+          "workerWarnings": 0
+        }
+      }
+    }
+  ],
+  "controlRange": {
+    "totalRegistered": [
+      19661,
+      19725
+    ],
+    "humanRegistered": [
+      19623,
+      19687
+    ],
+    "cashChangeRaw": [
+      10112725,
+      10176453
+    ],
+    "privateWorkers": [
+      18602,
+      18651
+    ],
+    "privateCapacity": [
+      19307,
+      19364
+    ],
+    "privateVacancies": [
+      705,
+      713
+    ]
+  },
+  "protocolSha256": "e00682d637589f014e726d3bcf5638fd8824b5b4122b84c489259a53fa9ca0ae",
+  "housingPlanSha256": "5de164de6a92aa746b9dfdadacbf6ef09d2c2b512f2a79dc744e5e816741f06a",
+  "admittedAddressPrefixesMatch": true,
+  "sourceSha256": "8c8db2e044bf321e70911f0c463f5dd00e99d66fa0a58eccef0c86a5ff79f9ee",
+  "coveredHomeBuildings": 6122,
+  "h1WithinObservedControlRange": false,
+  "h1OutsideFor": [
+    "totalRegistered",
+    "humanRegistered",
+    "cashChangeRaw"
+  ],
+  "h2VacancyHypothesis": false,
+  "h2Checks": {
+    "workersAboveBothControls": false,
+    "vacanciesBelowBothControls": true,
+    "capacityAtLeastControlMinimum": false
+  },
+  "h3LowerWorkRegistrationShareAt1000": true,
+  "h3Shares": [
+    "0.52",
+    "0.483"
+  ],
+  "startFrame": 531303,
+  "endFrame": 548858
+}

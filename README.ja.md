@@ -47,6 +47,10 @@ Cities: Skylines（初代）で、アンドロイド住民・配送・充電・�
 - [名古屋駅の航空写真比較](docs/nagoya-station-aerial-comparison.md)
 - [名古屋駅の区画別記録](docs/nagoya-station-block-by-block.md)
 
+## 🔬 比較実験一式
+
+アンドロイドの台数・学歴・勤務帯・受け取り時間を変えた90日実験のコード、条件、報告、実行ログ、AIエージェント用のスキルを [experiment/](experiment/README.ja.md) に置いています。開始セーブと地図データは含みません。
+
 ## 🧪 このリポジトリの実装範囲
 
 現在のコードには、関係はあるものの分けて読むべき三つの経路があります。

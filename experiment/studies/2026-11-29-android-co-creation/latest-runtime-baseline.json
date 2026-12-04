@@ -1,0 +1,63 @@
+{
+  "opening": {
+    "gameTime": "0003-06-13T15:41:07",
+    "telemetryTime": "0003-06-13T15:41:07",
+    "humans": 28728,
+    "humanJobs": 16619,
+    "androids": 18,
+    "androidJobs": 18,
+    "mixedHomes": 17,
+    "mixedWorkplaces": 18,
+    "transit": 13,
+    "charging": 0,
+    "events": {
+      "commutesStarted": 0,
+      "nativeWorkArrivals": 0,
+      "nativeCommutePathFailures": 0,
+      "chargeStarts": 0,
+      "returnsStarted": 0,
+      "shopReturnsArrived": 0
+    },
+    "deliveries": null
+  },
+  "end": {
+    "gameTime": "0003-06-27T22:09:13",
+    "telemetryTime": "0003-06-27T22:09:13",
+    "humans": 32718,
+    "humanJobs": 18370,
+    "androids": 18,
+    "androidJobs": 17,
+    "mixedHomes": 17,
+    "mixedWorkplaces": 16,
+    "transit": 2,
+    "charging": 1,
+    "events": {
+      "commutesStarted": 17,
+      "nativeWorkArrivals": 0,
+      "nativeCommutePathFailures": 0,
+      "chargeStarts": 3,
+      "returnsStarted": 2,
+      "shopReturnsArrived": 0
+    },
+    "deliveries": null
+  },
+  "sourceSave": "Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38",
+  "sourceSha256": "9d23d61824c4c9a88a82ce6b001b8a32e10ca6de6f537aaba9176249d03b44f0",
+  "demand": {
+    "ok": true,
+    "enabled": true,
+    "fullDemand": true,
+    "residential": 100,
+    "commercial": 100,
+    "workplace": 100,
+    "protectedAttempts": 0,
+    "overlapAttempts": 0
+  },
+  "unlimitedMoney": true,
+  "admission": null,
+  "requestedGameDays": 14,
+  "journal": "latest-runtime-baseline.jsonl",
+  "stopReason": "requested game time reached",
+  "gameHours": 342.4683333333333,
+  "samples": 32
+}

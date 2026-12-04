@@ -1,0 +1,329 @@
+{
+  "accepted": [
+    {
+      "block": 11234,
+      "row": 6,
+      "store": 14446,
+      "reusedCells": 4,
+      "x": 2569.646,
+      "z": -1794.453
+    },
+    {
+      "block": 11234,
+      "row": 2,
+      "store": 14446,
+      "reusedCells": 4,
+      "x": 2566.224,
+      "z": -1826.269
+    },
+    {
+      "block": 52520,
+      "row": 4,
+      "store": 14446,
+      "reusedCells": 4,
+      "x": 2665.096,
+      "z": -1804.718
+    },
+    {
+      "block": 16159,
+      "row": 0,
+      "store": 14446,
+      "reusedCells": 4,
+      "x": 2574.779,
+      "z": -1746.728
+    },
+    {
+      "block": 52520,
+      "row": 0,
+      "store": 14446,
+      "reusedCells": 4,
+      "x": 2668.518,
+      "z": -1772.902
+    },
+    {
+      "block": 39240,
+      "row": 6,
+      "store": 14446,
+      "reusedCells": 4,
+      "x": 2609.162,
+      "z": -1726.287
+    },
+    {
+      "block": 36307,
+      "row": 1,
+      "store": 14446,
+      "reusedCells": 4,
+      "x": 2593.8,
+      "z": -1870.057
+    },
+    {
+      "block": 16159,
+      "row": 4,
+      "store": 14446,
+      "reusedCells": 4,
+      "x": 2578.201,
+      "z": -1714.911
+    },
+    {
+      "block": 48298,
+      "row": 1,
+      "store": 13163,
+      "reusedCells": 0,
+      "x": 1917.952,
+      "z": -1264.346
+    },
+    {
+      "block": 26483,
+      "row": 1,
+      "store": 13163,
+      "reusedCells": 0,
+      "x": 2036.074,
+      "z": -1091.679
+    },
+    {
+      "block": 56214,
+      "row": 3,
+      "store": 13163,
+      "reusedCells": 0,
+      "x": 1760.593,
+      "z": -1253.531
+    },
+    {
+      "block": 24067,
+      "row": 1,
+      "store": 13163,
+      "reusedCells": 2,
+      "x": 1831.986,
+      "z": -900.295
+    },
+    {
+      "block": 47352,
+      "row": 5,
+      "store": 13163,
+      "reusedCells": 2,
+      "x": 1799.988,
+      "z": -900.682
+    },
+    {
+      "block": 47352,
+      "row": 1,
+      "store": 13163,
+      "reusedCells": 2,
+      "x": 1767.99,
+      "z": -901.069
+    },
+    {
+      "block": 681,
+      "row": 5,
+      "store": 13163,
+      "reusedCells": 2,
+      "x": 1738.057,
+      "z": -901.409
+    },
+    {
+      "block": 10578,
+      "row": 2,
+      "store": 13163,
+      "reusedCells": 4,
+      "x": 1961.009,
+      "z": -1142.528
+    },
+    {
+      "block": 53772,
+      "row": 0,
+      "store": 8003,
+      "reusedCells": 0,
+      "x": 1225.535,
+      "z": -1233.088
+    },
+    {
+      "block": 29042,
+      "row": 0,
+      "store": 8003,
+      "reusedCells": 0,
+      "x": 1094.66,
+      "z": -1003.469
+    },
+    {
+      "block": 828,
+      "row": 5,
+      "store": 8003,
+      "reusedCells": 0,
+      "x": 1155.621,
+      "z": -999.902
+    },
+    {
+      "block": 828,
+      "row": 1,
+      "store": 8003,
+      "reusedCells": 0,
+      "x": 1187.617,
+      "z": -999.394
+    },
+    {
+      "block": 46506,
+      "row": 5,
+      "store": 8003,
+      "reusedCells": 0,
+      "x": 1219.613,
+      "z": -998.885
+    },
+    {
+      "block": 46506,
+      "row": 1,
+      "store": 8003,
+      "reusedCells": 0,
+      "x": 1251.609,
+      "z": -998.377
+    },
+    {
+      "block": 2927,
+      "row": 5,
+      "store": 8003,
+      "reusedCells": 0,
+      "x": 1293.233,
+      "z": -998.018
+    },
+    {
+      "block": 9270,
+      "row": 0,
+      "store": 8003,
+      "reusedCells": 2,
+      "x": 1054.668,
+      "z": -1004.291
+    },
+    {
+      "block": 8913,
+      "row": 4,
+      "store": 11373,
+      "reusedCells": 0,
+      "x": 1725.052,
+      "z": 182.59
+    },
+    {
+      "block": 17047,
+      "row": 5,
+      "store": 11373,
+      "reusedCells": 0,
+      "x": 1798.852,
+      "z": 61.83
+    },
+    {
+      "block": 18220,
+      "row": 0,
+      "store": 11373,
+      "reusedCells": 0,
+      "x": 1829.367,
+      "z": 207.286
+    },
+    {
+      "block": 30329,
+      "row": 1,
+      "store": 11373,
+      "reusedCells": 0,
+      "x": 1549.547,
+      "z": 105.23
+    },
+    {
+      "block": 37666,
+      "row": 2,
+      "store": 11373,
+      "reusedCells": 0,
+      "x": 1554.313,
+      "z": 49.433
+    },
+    {
+      "block": 27168,
+      "row": 4,
+      "store": 11373,
+      "reusedCells": 0,
+      "x": 1896.142,
+      "z": 68.868
+    },
+    {
+      "block": 36371,
+      "row": 3,
+      "store": 11373,
+      "reusedCells": 0,
+      "x": 1508.662,
+      "z": 213.359
+    },
+    {
+      "block": 36662,
+      "row": 4,
+      "store": 11373,
+      "reusedCells": 0,
+      "x": 1674.706,
+      "z": -111.365
+    },
+    {
+      "block": 34816,
+      "row": 6,
+      "store": 7828,
+      "reusedCells": 0,
+      "x": 2214.976,
+      "z": -681.379
+    },
+    {
+      "block": 34816,
+      "row": 2,
+      "store": 7828,
+      "reusedCells": 0,
+      "x": 2208.238,
+      "z": -712.661
+    },
+    {
+      "block": 7028,
+      "row": 0,
+      "store": 7828,
+      "reusedCells": 0,
+      "x": 2203.474,
+      "z": -407.422
+    },
+    {
+      "block": 14820,
+      "row": 4,
+      "store": 7828,
+      "reusedCells": 0,
+      "x": 2235.363,
+      "z": -404.76
+    },
+    {
+      "block": 46293,
+      "row": 3,
+      "store": 7828,
+      "reusedCells": 0,
+      "x": 2316.582,
+      "z": -528.512
+    },
+    {
+      "block": 62959,
+      "row": 2,
+      "store": 7828,
+      "reusedCells": 0,
+      "x": 1826.102,
+      "z": -687.969
+    },
+    {
+      "block": 28734,
+      "row": 0,
+      "store": 7828,
+      "reusedCells": 0,
+      "x": 1795.904,
+      "z": -621.004
+    }
+  ],
+  "rejected": [
+    {
+      "plot": {
+        "block": 63838,
+        "row": 0,
+        "store": 7828,
+        "reusedCells": 0,
+        "x": 2064.476,
+        "z": -652.519
+      },
+      "reason": "No free road-facing zone cells for this prefab within 42 m."
+    }
+  ]
+}
