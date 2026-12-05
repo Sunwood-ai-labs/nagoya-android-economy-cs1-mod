@@ -21,7 +21,7 @@ description: Cities: Skylines上の名古屋の街で、アンドロイドの台
 
 ## 手順
 
-1. 必要なものを確認する（[README](README.ja.md#必要なもの)）。開始セーブと地図データがなければ実行できないと伝えて止まる。
+1. 必要なものを確認する（[README](README.ja.md#必要なもの)）。開始セーブと地図データがなければ、README の「開始データを受け取る」の利用条件を伝え、取得してよいか利用者に確認する。
 2. 一度だけビルドする。`android-mod/build.ps1` と `bridge/build.ps1` を実行し、`.build/android` と `.build/bridge` を作る。
 3. 利用者に、ゲームを閉じてよいか確認する。実行中はMODのDLLを一時的に差し替える（終了時に戻す）。
 4. 同じ引数に `--dry-run` を付けて条件を見せる。

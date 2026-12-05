@@ -16,7 +16,20 @@ This repository is intentionally source-first. The code and documentation are pu
 
 The historical submission PDF is a record of an earlier project state. It is not a statement that all embedded or referenced third-party material may be extracted and redistributed. An optional real-terrain bridge source, when present, is still only source code; it does not grant rights to external map data or game assets.
 
-The `experiment/` folder adds the experiment source code, scripts, reports and run logs. It does not add the starting save or the map data they need.
+The `experiment/` folder adds the experiment source code, scripts, reports and run logs.
+
+## Experiment starting data (separate branch)
+
+The [experiment-data branch](https://github.com/Sunwood-ai-labs/nagoya-android-economy-cs1-mod/tree/experiment-data) holds the starting save and a minimal data set. These files are **not** covered by the MIT license of the code. `ATTRIBUTION.txt` on that branch is the authoritative notice.
+
+| File or content | Terms |
+| --- | --- |
+| Starting save (`.crp`) | Cities: Skylines user-generated content: free, non-commercial use only. Made with OpenStreetMap roads (ODbL), PLATEAU, GSI elevation tiles, National Land Numerical Information railway data (N02) and zoning derived from MLIT city planning GIS data |
+| Building meshes and station layout | Processed from Project PLATEAU Nagoya (FY2022), CC BY 4.0 |
+| Height grid | Processed from GSI elevation tiles, with attribution |
+| Android 3D model | Made by Sunwood ai labs, MIT |
+
+The city planning GIS source data and the zoning grid derived from it are not distributed.
 
 ## External source families
 

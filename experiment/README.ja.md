@@ -16,12 +16,23 @@
 
 ## 必要なもの
 
-- Windows、Cities: Skylines（初代、Steam版）、CitiesHarmony
+- Windows、Cities: Skylines（初代、Steam版）、CitiesHarmony、[DualRoadAccess](https://github.com/Sunwood-ai-labs/cs1-dual-road-access)（住民と車の経路に影響します）
 - .NET Framework 3.5 の C# コンパイラ、Python 3.10 以上
-- 開始セーブ `Nagoya-PLATEAU17280-20261128-CoexistMaxDemand-38-CoCreation.crp`
-- 地図データ一式（`NAGOYA_DATA_ROOT` 以下）
+- 開始セーブと地図データ（[experiment-data ブランチ](https://github.com/Sunwood-ai-labs/nagoya-android-economy-cs1-mod/tree/experiment-data)）
 
-**開始セーブと地図データは、このリポジトリには含まれていません。** 外部データの利用条件があるためです（[データとライセンス](../docs/data-and-licenses.md)）。そのため、このリポジトリだけではゲーム上の再実行はできません。
+## 開始データを受け取る
+
+[experiment-data ブランチ](https://github.com/Sunwood-ai-labs/nagoya-android-economy-cs1-mod/tree/experiment-data) にあります。**利用条件はコードのMITとは別で、開始セーブは無料かつ非営利の利用に限ります。** 先に `ATTRIBUTION.txt` を読んでください。
+
+```powershell
+git clone --depth 1 --branch experiment-data https://github.com/Sunwood-ai-labs/nagoya-android-economy-cs1-mod C:\cs1data
+Expand-Archive C:\cs1data\nagoya-data.zip -DestinationPath C:\cs1data
+Copy-Item C:\cs1data\*.crp "$env:LOCALAPPDATA\Colossal Order\Cities_Skylines\Saves\"
+```
+
+パスが長いと読み込みに失敗するため、短い場所に展開してください。
+
+配布していないもの: 都市計画決定GISの元データと、そこから作った区画の格子ファイル。開始セーブには、そのデータを元に作ったゲーム内の区画が含まれます。
 
 ## ゲームなしで確かめる：報告の数値を再生成する
 
@@ -42,10 +53,10 @@ $harmony = '<CitiesHarmony.Harmony.dll のパス>'
 .\bridge\build.ps1 -ManagedDirectory $managed -HarmonyAssembly $harmony -OutputDirectory .build\bridge
 
 python run_experiment.py --robots 1000 --education high --label higher `
-  --game '<Cities.exe>' --data-root '<地図データ>' --android-assets '<アンドロイドの3Dモデル>' --build .build
+  --game '<Cities.exe>' --data-root C:\cs1data\data --android-assets C:\cs1data\data\android --build .build
 ```
 
-開始セーブはゲームのセーブフォルダに置きます。実行中は2つのMODのDLLを差し替え、終了時に元へ戻します。結果は `runs/<label>.json` に保存されます。
+初回は、ビルドした2つのDLLを `%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods\NagoyaAndroidDemo` と `...\Mods\SkylinesAgentBridge` に置き、ゲームのコンテンツマネージャーで CitiesHarmony、DualRoadAccess と合わせて有効にしてから、ゲームを閉じて実行します。実行中は2つのMODのDLLを差し替え、終了時に元へ戻します。結果は `runs/<label>.json` に保存されます。
 
 ## 注意
 

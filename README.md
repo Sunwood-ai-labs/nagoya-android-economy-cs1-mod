@@ -4,7 +4,7 @@ English | [日本語](README.ja.md)
 
 An experimental Cities: Skylines (2015) mod for studying how Android residents, deliveries, charging, zoning, and the native city economy can coexist in a Nagoya-scale test city. The repository contains the C# source, offline checks, and the written evidence from earlier runs.
 
-This is a research-oriented source repository, not a one-click map pack. The required game save, external Nagoya data, PLATEAU/OSM-derived datasets, meshes, and some runtime assets are not included. An optional real-terrain bridge source may be present, but it still needs external data and the other loaders used by the map workflow.
+This is a research-oriented source repository, not a one-click map pack. The required game save, external Nagoya data, PLATEAU/OSM-derived datasets, meshes, and some runtime assets are not included. The exception is the starting data for the comparison experiment, on a separate branch (see below). An optional real-terrain bridge source may be present, but it still needs external data and the other loaders used by the map workflow.
 
 ## 🖼️ See the development
 
@@ -49,7 +49,7 @@ The longer Japanese experiment notes remain available as source evidence:
 
 ## 🔬 Comparison experiment bundle
 
-[experiment/](experiment/README.ja.md) (Japanese) holds the code, conditions, reports, run logs and an AI-agent skill for the 90-day android experiments. The starting save and map data are not included.
+[experiment/](experiment/README.ja.md) (Japanese) holds the code, conditions, reports, run logs and an AI-agent skill for the 90-day android experiments. The starting save and a minimal set of map data are on the [experiment-data branch](https://github.com/Sunwood-ai-labs/nagoya-android-economy-cs1-mod/tree/experiment-data). Their terms differ from the code license, and the save is for non-commercial use only.
 
 ## 🧪 What this repository demonstrates
 
@@ -125,7 +125,7 @@ Paths are resolved once when the game process starts. Restart the game after cha
 
 ## ⚠️ Scope and limitations
 
-- No external saves, map packages, large terrain/building datasets, or mesh catalog are shipped. Optional bridge source does not make the map workflow self-contained.
+- No external saves, map packages, large terrain/building datasets, or mesh catalog are shipped, apart from the comparison experiment's starting data. Optional bridge source does not make the map workflow self-contained.
 - The real-terrain and station records describe a separate map-building/launcher workflow. They are retained as historical evidence and are not a promise that this DLL can install that map by itself.
 - Historical life-simulation results are evidence from prior runs, not a guarantee of current performance or a release benchmark. Re-run the checks against the exact save and data revision you intend to study.
 - Cities: Skylines and CitiesHarmony are third-party software. This project is not affiliated with or endorsed by Paradox Interactive, Colossal Order, or the data providers.
