@@ -1,0 +1,34 @@
+このブランチのファイルの出典と利用条件
+（ここのファイルは、リポジトリのコードのMITライセンスとは別扱いです）
+
+■ 開始セーブ（*.crp）
+Cities: Skylines（初代）の利用者作成コンテンツです。無料かつ非営利の利用に限ります。
+Paradox Interactive User Agreement  https://legal.paradoxplaza.com/eula
+ゲーム本体と素材の権利は各権利者にあります。このセーブは Paradox / Colossal Order の公式物ではありません。
+
+セーブの街づくりには次のデータを加工して使っています。
+- 道路: © OpenStreetMap contributors. Open Database License (ODbL)
+  https://www.openstreetmap.org/copyright  https://opendatacommons.org/licenses/odbl/
+- 建物の形・道路幅・土地利用: 下の PLATEAU
+- 地形: 下の地理院タイル
+- 鉄道: 出典「国土交通省国土数値情報ダウンロードサイト」（鉄道データ N02、2022年度）を加工
+  https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-v3_1.html
+- 用途地域: 出典「国土交通省 都市計画決定GISデータ」を加工
+  https://www.mlit.go.jp/toshi/tosiko/toshi_tosiko_tk_000087.html
+  （元データと、そこから作った区画の格子ファイルは、ここには含みません）
+
+■ nagoya-data.zip の建物（*.meshbin, *.png, *.tsv）と駅の配置
+出典: 3D都市モデル（Project PLATEAU）名古屋市（2022年度）を加工して作成
+https://www.geospatial.jp/ckan/dataset/plateau-23100-nagoya-shi-2022
+ライセンス: CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+
+■ nagoya-data.zip の height-north-up.bin
+出典: 地理院タイル（標高タイル（基盤地図情報数値標高モデル））を加工して作成
+https://maps.gsi.go.jp/development/ichiran.html
+
+■ nagoya-data.zip の android-finish-v1（アンドロイドの3Dモデル）
+Sunwood ai labs の自作。MIT License。
+
+加工者: Sunwood ai labs
+国、地方公共団体、各社が作成または推奨したものではありません。
+内容の正確性は保証しません。実在の建物や地形の測量には使えません。
